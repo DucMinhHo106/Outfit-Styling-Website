@@ -1,0 +1,86 @@
+[
+  {
+    "id": "hoodie-black",
+    "name": "Áo khoác hoodie đen",
+    "category": "outerwear",
+    "type": "hoodie",
+    "color": "black",
+    "hex": "#303034",
+    "image": "./assets/photos/black-jeans-hoodie.jpg",
+    "img": "./assets/photos/black-jeans-hoodie.jpg",
+    "tag": "Hoodie",
+    "desc": "Món từ lựa chọn tủ đồ đã lưu trước đây.",
+    "items": [
+      "Áo khoác hoodie đen"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/black-jeans-hoodie.jpg"
+    }
+  },
+  {
+    "id": "hoodie-white",
+    "name": "Áo hoodie trắng",
+    "category": "outerwear",
+    "type": "hoodie",
+    "color": "white",
+    "hex": "#f0ece5",
+    "image": "./assets/photos/white-hoodie-blue-jeans.jpg",
+    "img": "./assets/photos/white-hoodie-blue-jeans.jpg",
+    "tag": "Hoodie",
+    "desc": "Món từ lựa chọn tủ đồ đã lưu trước đây.",
+    "items": [
+      "Áo hoodie trắng"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/white-hoodie-blue-jeans.jpg"
+    }
+  },
+  {
+    "id": "denim-jacket-blue",
+    "name": "Áo khoác jeans xanh",
+    "category": "outerwear",
+    "type": "denim_jacket",
+    "color": "blue",
+    "hex": "#6484a1",
+    "image": "./assets/photos/blue-denim-jacket.jpg",
+    "img": "./assets/photos/blue-denim-jacket.jpg",
+    "tag": "Áo khoác jeans",
+    "desc": "Món từ lựa chọn tủ đồ đã lưu trước đây.",
+    "items": [
+      "Áo khoác jeans xanh"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/blue-denim-jacket.jpg"
+    }
+  },
+  {
+    "id": "overshirt-gray",
+    "name": "Áo sơ mi khoác xám",
+    "category": "outerwear",
+    "type": "overshirt",
+    "color": "gray",
+    "hex": "#96969c",
+    "image": "./assets/photos/gray-trousers-blazer.jpg",
+    "img": "./assets/photos/gray-trousers-blazer.jpg",
+    "tag": "Sơ mi khoác",
+    "desc": "Món từ lựa chọn tủ đồ đã lưu trước đây.",
+    "items": [
+      "Áo sơ mi khoác xám"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/gray-trousers-blazer.jpg"
+    }
+  }
+]

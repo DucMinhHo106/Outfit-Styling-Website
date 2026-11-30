@@ -4,7 +4,28 @@ const fs = require('node:fs');
 const path = require('node:path');
 const filename = path.join(__dirname, '../assets/js/admin-core.js');
 const core = fs.existsSync(filename) ? require(filename) : {};
-const reviewed = () => ({id:'photo-001',sourceUrl:'https://www.pinterest.com/pin/123456/',category:'pants',type:'jeans',color:'blue',name:'Quần jeans xanh',approved:true,fullBodyConfirmed:true,image:'outfit.jpg'});
+const reviewed = () => ({id:'photo-001',audience:'women',styleIds:['work'],category:'pants',type:'jeans',color:'blue',name:'Quần jeans xanh',approved:true,fullBodyConfirmed:true,image:'outfit.jpg'});
+
+test('review requires an editorial audience and at least one known style',()=>{
+  for (const patch of [{audience:undefined},{audience:'all'},{audience:'unknown'},{styleIds:undefined},{styleIds:[]},{styleIds:'work'},{styleIds:['unknown']},{styleIds:['work','constructor']},{styleIds:['work','work']}]) {
+    assert.throws(()=>core.exportRecords([{...reviewed(),...patch}]),JSON.stringify(patch));
+  }
+  const record={...reviewed(),audience:'men',styleIds:['street','school']};
+  const exported=core.exportRecords([record]);
+  assert.deepEqual(exported.records[0],record);
+  record.styleIds.push('social');
+  assert.deepEqual(exported.records[0].styleIds,['street','school']);
+});
+
+test('every live catalog garment can be reviewed and suggested with its canonical labels',()=>{
+  const catalog=JSON.parse(fs.readFileSync(path.join(__dirname,'../assets/data/item-catalog.json'),'utf8'));
+  assert.ok(catalog.length>=64);
+  for (const item of catalog) {
+    const record={...reviewed(),id:item.id,category:item.category,type:item.type,color:item.color,name:item.name};
+    assert.deepEqual(core.validateRecord(record),[],item.id);
+    assert.ok(core.candidatesFor(item.category).some(candidate=>candidate.type===item.type && candidate.color===item.color),item.id);
+  }
+});
 
 test('library photo resolves a safe same-origin photo and preserves source', () => {
   assert.equal(typeof core.resolveLibraryPhoto,'function');
@@ -39,14 +60,14 @@ test('maps only finite known model results in selected group and ranks top candi
   assert.deepEqual(mapped.map(x=>[x.type,x.color,x.score]),[[pants[1].type,pants[1].color,0.7],[pants[0].type,pants[0].color,0.2]]);
 });
 
-test('a beige vest can be suggested and reviewed only in outerwear', () => {
+test('a vest can be reviewed as a layer or a standalone top', () => {
   const candidates=core.mapCandidates([{label:'a person wearing beige sleeveless vest',score:0.65}], 'outerwear');
   assert.equal(candidates.length,1);
   assert.equal(candidates[0].type,'vest');
   assert.equal(candidates[0].color,'beige');
   const record={...reviewed(),category:'outerwear',type:'vest',color:'beige',name:'Áo gile be'};
   assert.deepEqual(core.exportRecords([record]),{version:1,records:[record]});
-  assert.ok(core.validateRecord({...record,category:'tops'}).length);
+  assert.deepEqual(core.validateRecord({...record,category:'tops'}),[]);assert.ok(core.validateRecord({...record,category:'pants'}).length);
   assert.deepEqual(core.mapCandidates([{label:'a person wearing beige sleeveless vest',score:0.65}],'pants'),[]);
 });
 
@@ -80,4 +101,10 @@ test('local upload accepts supported image MIME up to 12 MiB and rejects unsafe 
   for (const patch of [{type:'image/svg+xml'},{type:'text/html'},{size:0},{size:12*1024*1024+1},{name:'../outfit.jpg'}]) {
     assert.ok(core.validateFile({type:'image/png',size:500,name:'outfit.png',...patch}).length);
   }
+});
+
+test('reviewed import works without an image source link',()=>{
+ assert.deepEqual(core.validateRecord(reviewed()),[]);
+ assert.deepEqual(core.resolveLibraryPhoto({id:'women-01',image:'./assets/photos/women-01.jpg'},'https://stylemix.pages.dev/admin.html'),{id:'women-01',url:'https://stylemix.pages.dev/assets/photos/women-01.jpg',filename:'women-01.jpg'});
+ assert.ok(!Object.hasOwn(core.exportRecords([{...reviewed(),sourceUrl:'https://pinterest.com/pin/123/'}]).records[0],'sourceUrl'));
 });

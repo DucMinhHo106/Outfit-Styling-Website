@@ -1,93 +1,636 @@
 [
   {
-    "id": "trousers-black",
-    "name": "Quần vải đen",
-    "category": "pants",
-    "type": "trousers",
+    "id": "shirt-black",
+    "name": "Áo sơ mi đen",
+    "category": "tops",
+    "type": "shirt",
     "color": "black",
     "hex": "#303034",
-    "image": "./assets/photos/black-trousers.jpg",
-    "img": "./assets/photos/black-trousers.jpg",
-    "sourceUrl": "https://www.pinterest.com/pin/661325526579466558/",
-    "tag": "Quần vải",
-    "desc": "Ảnh outfit thật có quần vải đen. Chọn món theo loại và màu bạn đang có; không cần đúng thương hiệu trong ảnh.",
+    "image": "./assets/photos/men-01.jpg",
+    "img": "./assets/photos/men-01.jpg",
+    "tag": "Áo sơ mi",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
     "items": [
-      "Quần vải đen",
-      "Ảnh toàn thân để nhìn tổng thể phối đồ",
-      "Màu có thể khác nhẹ theo ánh sáng; chất liệu chưa xác minh"
-    ]
+      "Áo sơ mi đen"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-01.jpg",
+      "women": "./assets/photos/women-03.jpg"
+    }
   },
   {
-    "id": "jeans-black",
-    "name": "Quần jeans đen",
-    "category": "pants",
-    "type": "jeans",
-    "color": "black",
-    "hex": "#343438",
-    "image": "./assets/photos/black-jeans-hoodie.jpg",
-    "img": "./assets/photos/black-jeans-hoodie.jpg",
-    "sourceUrl": "https://www.pinterest.com/pin/1131036893952756050/",
-    "tag": "Quần jeans",
-    "desc": "Ảnh outfit thật có quần jeans đen. Chọn món theo loại và màu bạn đang có; không cần đúng thương hiệu trong ảnh.",
-    "items": [
-      "Quần jeans đen",
-      "Ảnh toàn thân để nhìn tổng thể phối đồ",
-      "Màu có thể khác nhẹ theo ánh sáng; chất liệu chưa xác minh"
-    ]
-  },
-  {
-    "id": "jeans-blue",
-    "name": "Quần jeans xanh biển",
-    "category": "pants",
-    "type": "jeans",
-    "color": "blue",
-    "hex": "#6484a1",
-    "image": "./assets/photos/blue-jeans-green-tee.jpg",
-    "img": "./assets/photos/blue-jeans-green-tee.jpg",
-    "sourceUrl": "https://www.pinterest.com/pin/915497430526409091/",
-    "tag": "Quần jeans",
-    "desc": "Ảnh outfit thật có quần jeans xanh biển. Chọn món theo loại và màu bạn đang có; không cần đúng thương hiệu trong ảnh.",
-    "items": [
-      "Quần jeans xanh biển",
-      "Ảnh toàn thân để nhìn tổng thể phối đồ",
-      "Màu có thể khác nhẹ theo ánh sáng; chất liệu chưa xác minh"
-    ]
-  },
-  {
-    "id": "trousers-beige",
-    "name": "Quần vải be",
-    "category": "pants",
-    "type": "trousers",
-    "color": "beige",
-    "hex": "#c4ae8b",
-    "image": "./assets/photos/beige-trousers-brown-jacket.jpg",
-    "img": "./assets/photos/beige-trousers-brown-jacket.jpg",
-    "sourceUrl": "https://www.pinterest.com/pin/1130122100274089024/",
-    "tag": "Quần vải",
-    "desc": "Ảnh outfit thật có quần vải be. Chọn món theo loại và màu bạn đang có; không cần đúng thương hiệu trong ảnh.",
-    "items": [
-      "Quần vải be",
-      "Ảnh toàn thân để nhìn tổng thể phối đồ",
-      "Màu có thể khác nhẹ theo ánh sáng; chất liệu chưa xác minh"
-    ]
-  },
-  {
-    "id": "trousers-gray",
-    "name": "Quần vải xám",
-    "category": "pants",
-    "type": "trousers",
+    "id": "vest-gray",
+    "name": "Áo gile xám",
+    "category": "outerwear",
+    "type": "vest",
     "color": "gray",
     "hex": "#96969c",
-    "image": "./assets/photos/gray-trousers-black-tee.jpg",
-    "img": "./assets/photos/gray-trousers-black-tee.jpg",
-    "sourceUrl": "https://www.pinterest.com/pin/706642997874745107/",
-    "tag": "Quần vải",
-    "desc": "Ảnh outfit thật có quần vải xám. Chọn món theo loại và màu bạn đang có; không cần đúng thương hiệu trong ảnh.",
+    "image": "./assets/photos/men-01.jpg",
+    "img": "./assets/photos/men-01.jpg",
+    "tag": "Áo gile",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
     "items": [
-      "Quần vải xám",
-      "Ảnh toàn thân để nhìn tổng thể phối đồ",
-      "Màu có thể khác nhẹ theo ánh sáng; chất liệu chưa xác minh"
-    ]
+      "Áo gile xám"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-01.jpg"
+    }
+  },
+  {
+    "id": "pants-black",
+    "name": "Quần dài đen",
+    "category": "pants",
+    "type": "pants",
+    "color": "black",
+    "hex": "#303034",
+    "image": "./assets/photos/men-01.jpg",
+    "img": "./assets/photos/men-01.jpg",
+    "tag": "Quần dài",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Quần dài đen"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-01.jpg",
+      "women": "./assets/photos/women-04.jpg"
+    }
+  },
+  {
+    "id": "knit-brown",
+    "name": "Áo dệt kim nâu",
+    "category": "tops",
+    "type": "knit",
+    "color": "brown",
+    "hex": "#6d4d35",
+    "image": "./assets/photos/men-02.jpg",
+    "img": "./assets/photos/men-02.jpg",
+    "tag": "Áo dệt kim",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo dệt kim nâu"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-02.jpg"
+    }
+  },
+  {
+    "id": "inner-white",
+    "name": "Áo mặc trong trắng",
+    "category": "tops",
+    "type": "inner",
+    "color": "white",
+    "hex": "#f1f1ee",
+    "image": "./assets/photos/men-02.jpg",
+    "img": "./assets/photos/men-02.jpg",
+    "tag": "Áo mặc trong",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo mặc trong trắng"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-02.jpg",
+      "women": "./assets/photos/women-15.jpg"
+    }
+  },
+  {
+    "id": "pants-beige",
+    "name": "Quần dài be",
+    "category": "pants",
+    "type": "pants",
+    "color": "beige",
+    "hex": "#c4ae8b",
+    "image": "./assets/photos/men-02.jpg",
+    "img": "./assets/photos/men-02.jpg",
+    "tag": "Quần dài",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Quần dài be"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-02.jpg",
+      "women": "./assets/photos/women-03.jpg"
+    }
+  },
+  {
+    "id": "shirt-navy",
+    "name": "Áo sơ mi navy",
+    "category": "tops",
+    "type": "shirt",
+    "color": "navy",
+    "hex": "#233345",
+    "image": "./assets/photos/men-03.jpg",
+    "img": "./assets/photos/men-03.jpg",
+    "tag": "Áo sơ mi",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo sơ mi navy"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-03.jpg",
+      "women": "./assets/photos/women-24.jpg"
+    }
+  },
+  {
+    "id": "pants-gray",
+    "name": "Quần dài xám",
+    "category": "pants",
+    "type": "pants",
+    "color": "gray",
+    "hex": "#96969c",
+    "image": "./assets/photos/men-03.jpg",
+    "img": "./assets/photos/men-03.jpg",
+    "tag": "Quần dài",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Quần dài xám"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-03.jpg",
+      "women": "./assets/photos/women-11.jpg"
+    }
+  },
+  {
+    "id": "jacket-brown",
+    "name": "Áo khoác nâu",
+    "category": "outerwear",
+    "type": "jacket",
+    "color": "brown",
+    "hex": "#6d4d35",
+    "image": "./assets/photos/men-04.jpg",
+    "img": "./assets/photos/men-04.jpg",
+    "tag": "Áo khoác",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo khoác nâu"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-04.jpg"
+    }
+  },
+  {
+    "id": "tee-gray",
+    "name": "Áo thun xám",
+    "category": "tops",
+    "type": "tee",
+    "color": "gray",
+    "hex": "#96969c",
+    "image": "./assets/photos/men-04.jpg",
+    "img": "./assets/photos/men-04.jpg",
+    "tag": "Áo thun",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo thun xám"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-04.jpg"
+    }
+  },
+  {
+    "id": "longsleeve-burgundy",
+    "name": "Áo dài tay đỏ rượu",
+    "category": "tops",
+    "type": "longsleeve",
+    "color": "burgundy",
+    "hex": "#74323f",
+    "image": "./assets/photos/men-05.jpg",
+    "img": "./assets/photos/men-05.jpg",
+    "tag": "Áo dài tay",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo dài tay đỏ rượu"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-05.jpg"
+    }
+  },
+  {
+    "id": "pants-cream",
+    "name": "Quần dài kem",
+    "category": "pants",
+    "type": "pants",
+    "color": "cream",
+    "hex": "#e8dfcd",
+    "image": "./assets/photos/men-05.jpg",
+    "img": "./assets/photos/men-05.jpg",
+    "tag": "Quần dài",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Quần dài kem"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-05.jpg",
+      "women": "./assets/photos/women-27.jpg"
+    }
+  },
+  {
+    "id": "longsleeve-white",
+    "name": "Áo dài tay trắng",
+    "category": "tops",
+    "type": "longsleeve",
+    "color": "white",
+    "hex": "#f1f1ee",
+    "image": "./assets/photos/men-08.jpg",
+    "img": "./assets/photos/men-08.jpg",
+    "tag": "Áo dài tay",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo dài tay trắng"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-08.jpg"
+    }
+  },
+  {
+    "id": "longsleeve-gray",
+    "name": "Áo dài tay xám",
+    "category": "tops",
+    "type": "longsleeve",
+    "color": "gray",
+    "hex": "#96969c",
+    "image": "./assets/photos/men-09.jpg",
+    "img": "./assets/photos/men-09.jpg",
+    "tag": "Áo dài tay",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo dài tay xám"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-09.jpg"
+    }
+  },
+  {
+    "id": "plaidpants-gray",
+    "name": "Quần dài kẻ xám",
+    "category": "pants",
+    "type": "plaidpants",
+    "color": "gray",
+    "hex": "#96969c",
+    "image": "./assets/photos/men-09.jpg",
+    "img": "./assets/photos/men-09.jpg",
+    "tag": "Quần dài kẻ",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Quần dài kẻ xám"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-09.jpg"
+    }
+  },
+  {
+    "id": "knit-black",
+    "name": "Áo dệt kim đen",
+    "category": "tops",
+    "type": "knit",
+    "color": "black",
+    "hex": "#303034",
+    "image": "./assets/photos/men-10.jpg",
+    "img": "./assets/photos/men-10.jpg",
+    "tag": "Áo dệt kim",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo dệt kim đen"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-10.jpg"
+    }
+  },
+  {
+    "id": "shirt-gray",
+    "name": "Áo sơ mi xám",
+    "category": "tops",
+    "type": "shirt",
+    "color": "gray",
+    "hex": "#96969c",
+    "image": "./assets/photos/men-11.jpg",
+    "img": "./assets/photos/men-11.jpg",
+    "tag": "Áo sơ mi",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo sơ mi xám"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-11.jpg"
+    }
+  },
+  {
+    "id": "knit-white",
+    "name": "Áo dệt kim trắng",
+    "category": "tops",
+    "type": "knit",
+    "color": "white",
+    "hex": "#f1f1ee",
+    "image": "./assets/photos/men-12.jpg",
+    "img": "./assets/photos/men-12.jpg",
+    "tag": "Áo dệt kim",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo dệt kim trắng"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-12.jpg"
+    }
+  },
+  {
+    "id": "blazer-black",
+    "name": "Áo blazer đen",
+    "category": "outerwear",
+    "type": "blazer",
+    "color": "black",
+    "hex": "#303034",
+    "image": "./assets/photos/men-13.jpg",
+    "img": "./assets/photos/men-13.jpg",
+    "tag": "Áo blazer",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo blazer đen"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-13.jpg",
+      "women": "./assets/photos/women-07.jpg"
+    }
+  },
+  {
+    "id": "shirt-white",
+    "name": "Áo sơ mi trắng",
+    "category": "tops",
+    "type": "shirt",
+    "color": "white",
+    "hex": "#f1f1ee",
+    "image": "./assets/photos/men-13.jpg",
+    "img": "./assets/photos/men-13.jpg",
+    "tag": "Áo sơ mi",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo sơ mi trắng"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-13.jpg",
+      "women": "./assets/photos/women-07.jpg"
+    }
+  },
+  {
+    "id": "shirt-brown",
+    "name": "Áo sơ mi nâu",
+    "category": "tops",
+    "type": "shirt",
+    "color": "brown",
+    "hex": "#6d4d35",
+    "image": "./assets/photos/men-14.jpg",
+    "img": "./assets/photos/men-14.jpg",
+    "tag": "Áo sơ mi",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo sơ mi nâu"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-14.jpg",
+      "women": "./assets/photos/women-02.jpg"
+    }
+  },
+  {
+    "id": "vest-beige",
+    "name": "Áo gile be",
+    "category": "outerwear",
+    "type": "vest",
+    "color": "beige",
+    "hex": "#c4ae8b",
+    "image": "./assets/photos/men-14.jpg",
+    "img": "./assets/photos/men-14.jpg",
+    "tag": "Áo gile",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo gile be"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-14.jpg"
+    }
+  },
+  {
+    "id": "pants-white",
+    "name": "Quần dài trắng",
+    "category": "pants",
+    "type": "pants",
+    "color": "white",
+    "hex": "#f1f1ee",
+    "image": "./assets/photos/men-14.jpg",
+    "img": "./assets/photos/men-14.jpg",
+    "tag": "Quần dài",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Quần dài trắng"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-14.jpg",
+      "women": "./assets/photos/women-05.jpg"
+    }
+  },
+  {
+    "id": "coat-brown",
+    "name": "Áo khoác dài nâu",
+    "category": "outerwear",
+    "type": "coat",
+    "color": "brown",
+    "hex": "#6d4d35",
+    "image": "./assets/photos/men-16.jpg",
+    "img": "./assets/photos/men-16.jpg",
+    "tag": "Áo khoác dài",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo khoác dài nâu"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-16.jpg"
+    }
+  },
+  {
+    "id": "shirt-beige",
+    "name": "Áo sơ mi be",
+    "category": "tops",
+    "type": "shirt",
+    "color": "beige",
+    "hex": "#c4ae8b",
+    "image": "./assets/photos/men-16.jpg",
+    "img": "./assets/photos/men-16.jpg",
+    "tag": "Áo sơ mi",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo sơ mi be"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-16.jpg"
+    }
+  },
+  {
+    "id": "pants-green",
+    "name": "Quần dài xanh rêu",
+    "category": "pants",
+    "type": "pants",
+    "color": "green",
+    "hex": "#566047",
+    "image": "./assets/photos/men-16.jpg",
+    "img": "./assets/photos/men-16.jpg",
+    "tag": "Quần dài",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Quần dài xanh rêu"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-16.jpg"
+    }
+  },
+  {
+    "id": "polo-cream",
+    "name": "Áo polo kem",
+    "category": "tops",
+    "type": "polo",
+    "color": "cream",
+    "hex": "#e8dfcd",
+    "image": "./assets/photos/men-17.jpg",
+    "img": "./assets/photos/men-17.jpg",
+    "tag": "Áo polo",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo polo kem"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-17.jpg"
+    }
+  },
+  {
+    "id": "cardigan-blue",
+    "name": "Áo cardigan xanh dương",
+    "category": "outerwear",
+    "type": "cardigan",
+    "color": "blue",
+    "hex": "#6484a1",
+    "image": "./assets/photos/men-18.jpg",
+    "img": "./assets/photos/men-18.jpg",
+    "tag": "Áo cardigan",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo cardigan xanh dương"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-18.jpg",
+      "women": "./assets/photos/women-20.jpg"
+    }
+  },
+  {
+    "id": "patternshirt-white",
+    "name": "Áo sơ mi họa tiết trắng",
+    "category": "tops",
+    "type": "patternshirt",
+    "color": "white",
+    "hex": "#f1f1ee",
+    "image": "./assets/photos/men-18.jpg",
+    "img": "./assets/photos/men-18.jpg",
+    "tag": "Áo sơ mi họa tiết",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo sơ mi họa tiết trắng"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-18.jpg"
+    }
   },
   {
     "id": "tee-black",
@@ -96,16 +639,86 @@
     "type": "tee",
     "color": "black",
     "hex": "#303034",
-    "image": "./assets/photos/black-trousers.jpg",
-    "img": "./assets/photos/black-trousers.jpg",
-    "sourceUrl": "https://www.pinterest.com/pin/661325526579466558/",
+    "image": "./assets/photos/men-19.jpg",
+    "img": "./assets/photos/men-19.jpg",
     "tag": "Áo thun",
-    "desc": "Ảnh outfit thật có áo thun đen. Chọn món theo loại và màu bạn đang có; không cần đúng thương hiệu trong ảnh.",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
     "items": [
-      "Áo thun đen",
-      "Ảnh toàn thân để nhìn tổng thể phối đồ",
-      "Màu có thể khác nhẹ theo ánh sáng; chất liệu chưa xác minh"
-    ]
+      "Áo thun đen"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-19.jpg",
+      "women": "./assets/photos/women-16.jpg"
+    }
+  },
+  {
+    "id": "tee-green",
+    "name": "Áo thun xanh rêu",
+    "category": "tops",
+    "type": "tee",
+    "color": "green",
+    "hex": "#566047",
+    "image": "./assets/photos/men-21.jpg",
+    "img": "./assets/photos/men-21.jpg",
+    "tag": "Áo thun",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo thun xanh rêu"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-21.jpg",
+      "women": "./assets/photos/women-05.jpg"
+    }
+  },
+  {
+    "id": "jeans-black",
+    "name": "Quần jeans đen",
+    "category": "pants",
+    "type": "jeans",
+    "color": "black",
+    "hex": "#303034",
+    "image": "./assets/photos/men-21.jpg",
+    "img": "./assets/photos/men-21.jpg",
+    "tag": "Quần jeans",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Quần jeans đen"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-21.jpg"
+    }
+  },
+  {
+    "id": "overshirt-beige",
+    "name": "Áo sơ mi khoác be",
+    "category": "outerwear",
+    "type": "overshirt",
+    "color": "beige",
+    "hex": "#c4ae8b",
+    "image": "./assets/photos/men-22.jpg",
+    "img": "./assets/photos/men-22.jpg",
+    "tag": "Áo sơ mi khoác",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo sơ mi khoác be"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-22.jpg"
+    }
   },
   {
     "id": "tee-white",
@@ -113,89 +726,660 @@
     "category": "tops",
     "type": "tee",
     "color": "white",
-    "hex": "#f0ece5",
-    "image": "./assets/photos/white-tee-blue-jeans.jpg",
-    "img": "./assets/photos/white-tee-blue-jeans.jpg",
-    "sourceUrl": "https://www.pinterest.com/pin/1135118281119740169/",
+    "hex": "#f1f1ee",
+    "image": "./assets/photos/men-22.jpg",
+    "img": "./assets/photos/men-22.jpg",
     "tag": "Áo thun",
-    "desc": "Ảnh outfit thật có áo thun trắng. Chọn món theo loại và màu bạn đang có; không cần đúng thương hiệu trong ảnh.",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
     "items": [
-      "Áo thun trắng",
-      "Ảnh toàn thân để nhìn tổng thể phối đồ",
-      "Màu có thể khác nhẹ theo ánh sáng; chất liệu chưa xác minh"
-    ]
+      "Áo thun trắng"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-22.jpg"
+    }
   },
   {
-    "id": "tee-green",
-    "name": "Áo thun xanh lá",
-    "category": "tops",
-    "type": "tee",
-    "color": "green",
-    "hex": "#245547",
-    "image": "./assets/photos/blue-jeans-green-tee.jpg",
-    "img": "./assets/photos/blue-jeans-green-tee.jpg",
-    "sourceUrl": "https://www.pinterest.com/pin/915497430526409091/",
-    "tag": "Áo thun",
-    "desc": "Ảnh outfit thật có áo thun xanh lá. Chọn món theo loại và màu bạn đang có; không cần đúng thương hiệu trong ảnh.",
+    "id": "pants-navy",
+    "name": "Quần dài navy",
+    "category": "pants",
+    "type": "pants",
+    "color": "navy",
+    "hex": "#233345",
+    "image": "./assets/photos/men-22.jpg",
+    "img": "./assets/photos/men-22.jpg",
+    "tag": "Quần dài",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
     "items": [
-      "Áo thun xanh lá",
-      "Ảnh toàn thân để nhìn tổng thể phối đồ",
-      "Màu có thể khác nhẹ theo ánh sáng; chất liệu chưa xác minh"
-    ]
+      "Quần dài navy"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-22.jpg",
+      "women": "./assets/photos/women-01.jpg"
+    }
   },
   {
-    "id": "shirt-white",
-    "name": "Áo sơ mi trắng",
-    "category": "tops",
-    "type": "shirt",
-    "color": "white",
-    "hex": "#f0ece5",
-    "image": "./assets/photos/white-shirt-black-trousers.jpg",
-    "img": "./assets/photos/white-shirt-black-trousers.jpg",
-    "sourceUrl": "https://www.pinterest.com/pin/359513982770774871/",
-    "tag": "Sơ mi",
-    "desc": "Ảnh outfit thật có áo sơ mi trắng. Chọn món theo loại và màu bạn đang có; không cần đúng thương hiệu trong ảnh.",
-    "items": [
-      "Áo sơ mi trắng",
-      "Ảnh toàn thân để nhìn tổng thể phối đồ",
-      "Màu có thể khác nhẹ theo ánh sáng; chất liệu chưa xác minh"
-    ]
-  },
-  {
-    "id": "shirt-black",
-    "name": "Áo sơ mi đen",
-    "category": "tops",
-    "type": "shirt",
+    "id": "jacket-black",
+    "name": "Áo khoác đen",
+    "category": "outerwear",
+    "type": "jacket",
     "color": "black",
     "hex": "#303034",
-    "image": "./assets/photos/beige-trousers-brown-jacket.jpg",
-    "img": "./assets/photos/beige-trousers-brown-jacket.jpg",
-    "sourceUrl": "https://www.pinterest.com/pin/1130122100274089024/",
-    "tag": "Sơ mi",
-    "desc": "Ảnh outfit thật có áo sơ mi đen. Chọn món theo loại và màu bạn đang có; không cần đúng thương hiệu trong ảnh.",
+    "image": "./assets/photos/men-23.jpg",
+    "img": "./assets/photos/men-23.jpg",
+    "tag": "Áo khoác",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
     "items": [
-      "Áo sơ mi đen",
-      "Ảnh toàn thân để nhìn tổng thể phối đồ",
-      "Màu có thể khác nhẹ theo ánh sáng; chất liệu chưa xác minh"
-    ]
+      "Áo khoác đen"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-23.jpg"
+    }
   },
   {
-    "id": "inner-white",
-    "name": "Áo mặc trong trắng",
-    "category": "tops",
-    "type": "inner_top",
-    "color": "white",
-    "hex": "#f0ece5",
-    "image": "./assets/photos/gray-trousers-blazer.jpg",
-    "img": "./assets/photos/gray-trousers-blazer.jpg",
-    "sourceUrl": "https://www.pinterest.com/pin/1125055550701020154/",
-    "tag": "Áo mặc trong",
-    "desc": "Ảnh outfit thật có áo mặc trong trắng. Chọn món theo loại và màu bạn đang có; không cần đúng thương hiệu trong ảnh.",
+    "id": "jeans-blue",
+    "name": "Quần jeans xanh dương",
+    "category": "pants",
+    "type": "jeans",
+    "color": "blue",
+    "hex": "#6484a1",
+    "image": "./assets/photos/men-23.jpg",
+    "img": "./assets/photos/men-23.jpg",
+    "tag": "Quần jeans",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
     "items": [
-      "Áo mặc trong trắng",
-      "Ảnh toàn thân để nhìn tổng thể phối đồ",
-      "Màu có thể khác nhẹ theo ánh sáng; chất liệu chưa xác minh"
-    ]
+      "Quần jeans xanh dương"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-23.jpg"
+    }
+  },
+  {
+    "id": "blazer-green",
+    "name": "Áo blazer xanh rêu",
+    "category": "outerwear",
+    "type": "blazer",
+    "color": "green",
+    "hex": "#566047",
+    "image": "./assets/photos/men-24.jpg",
+    "img": "./assets/photos/men-24.jpg",
+    "tag": "Áo blazer",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo blazer xanh rêu"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-24.jpg",
+      "women": "./assets/photos/women-16.jpg"
+    }
+  },
+  {
+    "id": "shirt-blue",
+    "name": "Áo sơ mi xanh dương",
+    "category": "tops",
+    "type": "shirt",
+    "color": "blue",
+    "hex": "#6484a1",
+    "image": "./assets/photos/men-24.jpg",
+    "img": "./assets/photos/men-24.jpg",
+    "tag": "Áo sơ mi",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo sơ mi xanh dương"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-24.jpg",
+      "women": "./assets/photos/women-04.jpg"
+    }
+  },
+  {
+    "id": "knit-gray",
+    "name": "Áo dệt kim xám",
+    "category": "tops",
+    "type": "knit",
+    "color": "gray",
+    "hex": "#96969c",
+    "image": "./assets/photos/men-25.jpg",
+    "img": "./assets/photos/men-25.jpg",
+    "tag": "Áo dệt kim",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo dệt kim xám"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-25.jpg"
+    }
+  },
+  {
+    "id": "blazer-brown",
+    "name": "Áo blazer nâu",
+    "category": "outerwear",
+    "type": "blazer",
+    "color": "brown",
+    "hex": "#6d4d35",
+    "image": "./assets/photos/men-26.jpg",
+    "img": "./assets/photos/men-26.jpg",
+    "tag": "Áo blazer",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo blazer nâu"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-26.jpg",
+      "women": "./assets/photos/women-15.jpg"
+    }
+  },
+  {
+    "id": "pants-brown",
+    "name": "Quần dài nâu",
+    "category": "pants",
+    "type": "pants",
+    "color": "brown",
+    "hex": "#6d4d35",
+    "image": "./assets/photos/men-26.jpg",
+    "img": "./assets/photos/men-26.jpg",
+    "tag": "Quần dài",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Quần dài nâu"
+    ],
+    "audiences": [
+      "men",
+      "women"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-26.jpg",
+      "women": "./assets/photos/women-08.jpg"
+    }
+  },
+  {
+    "id": "floralshirt-black",
+    "name": "Áo sơ mi hoa đen",
+    "category": "tops",
+    "type": "floralshirt",
+    "color": "black",
+    "hex": "#303034",
+    "image": "./assets/photos/men-29.jpg",
+    "img": "./assets/photos/men-29.jpg",
+    "tag": "Áo sơ mi hoa",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo sơ mi hoa đen"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-29.jpg"
+    }
+  },
+  {
+    "id": "shorts-black",
+    "name": "Quần short đen",
+    "category": "pants",
+    "type": "shorts",
+    "color": "black",
+    "hex": "#303034",
+    "image": "./assets/photos/men-29.jpg",
+    "img": "./assets/photos/men-29.jpg",
+    "tag": "Quần short",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Quần short đen"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/men-29.jpg"
+    }
+  },
+  {
+    "id": "knit-beige",
+    "name": "Áo dệt kim be",
+    "category": "tops",
+    "type": "knit",
+    "color": "beige",
+    "hex": "#c4ae8b",
+    "image": "./assets/photos/women-01.jpg",
+    "img": "./assets/photos/women-01.jpg",
+    "tag": "Áo dệt kim",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo dệt kim be"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-01.jpg"
+    }
+  },
+  {
+    "id": "skirt-beige",
+    "name": "Chân váy dài be",
+    "category": "pants",
+    "type": "skirt",
+    "color": "beige",
+    "hex": "#c4ae8b",
+    "image": "./assets/photos/women-02.jpg",
+    "img": "./assets/photos/women-02.jpg",
+    "tag": "Chân váy dài",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Chân váy dài be"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-02.jpg"
+    }
+  },
+  {
+    "id": "bowblouse-beige",
+    "name": "Áo blouse thắt nơ be",
+    "category": "tops",
+    "type": "bowblouse",
+    "color": "beige",
+    "hex": "#c4ae8b",
+    "image": "./assets/photos/women-08.jpg",
+    "img": "./assets/photos/women-08.jpg",
+    "tag": "Áo blouse thắt nơ",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo blouse thắt nơ be"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-08.jpg"
+    }
+  },
+  {
+    "id": "shirt-cream",
+    "name": "Áo sơ mi kem",
+    "category": "tops",
+    "type": "shirt",
+    "color": "cream",
+    "hex": "#e8dfcd",
+    "image": "./assets/photos/women-10.jpg",
+    "img": "./assets/photos/women-10.jpg",
+    "tag": "Áo sơ mi",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo sơ mi kem"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-10.jpg"
+    }
+  },
+  {
+    "id": "stripedshirt-brown",
+    "name": "Áo sơ mi sọc nâu",
+    "category": "tops",
+    "type": "stripedshirt",
+    "color": "brown",
+    "hex": "#6d4d35",
+    "image": "./assets/photos/women-11.jpg",
+    "img": "./assets/photos/women-11.jpg",
+    "tag": "Áo sơ mi sọc",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo sơ mi sọc nâu"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-11.jpg"
+    }
+  },
+  {
+    "id": "bowblouse-white",
+    "name": "Áo blouse thắt nơ trắng",
+    "category": "tops",
+    "type": "bowblouse",
+    "color": "white",
+    "hex": "#f1f1ee",
+    "image": "./assets/photos/women-12.jpg",
+    "img": "./assets/photos/women-12.jpg",
+    "tag": "Áo blouse thắt nơ",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo blouse thắt nơ trắng"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-12.jpg"
+    }
+  },
+  {
+    "id": "miniskirt-brown",
+    "name": "Chân váy ngắn nâu",
+    "category": "pants",
+    "type": "miniskirt",
+    "color": "brown",
+    "hex": "#6d4d35",
+    "image": "./assets/photos/women-12.jpg",
+    "img": "./assets/photos/women-12.jpg",
+    "tag": "Chân váy ngắn",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Chân váy ngắn nâu"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-12.jpg"
+    }
+  },
+  {
+    "id": "kneeskirt-brown",
+    "name": "Chân váy ngang gối nâu",
+    "category": "pants",
+    "type": "kneeskirt",
+    "color": "brown",
+    "hex": "#6d4d35",
+    "image": "./assets/photos/women-15.jpg",
+    "img": "./assets/photos/women-15.jpg",
+    "tag": "Chân váy ngang gối",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Chân váy ngang gối nâu"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-15.jpg"
+    }
+  },
+  {
+    "id": "tee-brown",
+    "name": "Áo thun nâu",
+    "category": "tops",
+    "type": "tee",
+    "color": "brown",
+    "hex": "#6d4d35",
+    "image": "./assets/photos/women-17.jpg",
+    "img": "./assets/photos/women-17.jpg",
+    "tag": "Áo thun",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo thun nâu"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-17.jpg"
+    }
+  },
+  {
+    "id": "shirt-burgundy",
+    "name": "Áo sơ mi đỏ rượu",
+    "category": "tops",
+    "type": "shirt",
+    "color": "burgundy",
+    "hex": "#74323f",
+    "image": "./assets/photos/women-19.jpg",
+    "img": "./assets/photos/women-19.jpg",
+    "tag": "Áo sơ mi",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo sơ mi đỏ rượu"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-19.jpg"
+    }
+  },
+  {
+    "id": "polo-blue",
+    "name": "Áo polo xanh dương",
+    "category": "tops",
+    "type": "polo",
+    "color": "blue",
+    "hex": "#6484a1",
+    "image": "./assets/photos/women-21.jpg",
+    "img": "./assets/photos/women-21.jpg",
+    "tag": "Áo polo",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo polo xanh dương"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-21.jpg"
+    }
+  },
+  {
+    "id": "closedblazer-cream",
+    "name": "Áo blazer cài kín kem",
+    "category": "tops",
+    "type": "closedblazer",
+    "color": "cream",
+    "hex": "#e8dfcd",
+    "image": "./assets/photos/women-25.jpg",
+    "img": "./assets/photos/women-25.jpg",
+    "tag": "Áo blazer cài kín",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo blazer cài kín kem"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-25.jpg"
+    }
+  },
+  {
+    "id": "shirt-green",
+    "name": "Áo sơ mi xanh rêu",
+    "category": "tops",
+    "type": "shirt",
+    "color": "green",
+    "hex": "#566047",
+    "image": "./assets/photos/women-26.jpg",
+    "img": "./assets/photos/women-26.jpg",
+    "tag": "Áo sơ mi",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo sơ mi xanh rêu"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-26.jpg"
+    }
+  },
+  {
+    "id": "blazer-cream",
+    "name": "Áo blazer kem",
+    "category": "outerwear",
+    "type": "blazer",
+    "color": "cream",
+    "hex": "#e8dfcd",
+    "image": "./assets/photos/women-27.jpg",
+    "img": "./assets/photos/women-27.jpg",
+    "tag": "Áo blazer",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo blazer kem"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-27.jpg"
+    }
+  },
+  {
+    "id": "inner-beige",
+    "name": "Áo mặc trong be",
+    "category": "tops",
+    "type": "inner",
+    "color": "beige",
+    "hex": "#c4ae8b",
+    "image": "./assets/photos/women-27.jpg",
+    "img": "./assets/photos/women-27.jpg",
+    "tag": "Áo mặc trong",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo mặc trong be"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-27.jpg"
+    }
+  },
+  {
+    "id": "skirt-black",
+    "name": "Chân váy dài đen",
+    "category": "pants",
+    "type": "skirt",
+    "color": "black",
+    "hex": "#303034",
+    "image": "./assets/photos/women-28.jpg",
+    "img": "./assets/photos/women-28.jpg",
+    "tag": "Chân váy dài",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Chân váy dài đen"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-28.jpg"
+    }
+  },
+  {
+    "id": "checktop-green",
+    "name": "Áo kẻ không tay xanh rêu",
+    "category": "tops",
+    "type": "checktop",
+    "color": "green",
+    "hex": "#566047",
+    "image": "./assets/photos/women-29.jpg",
+    "img": "./assets/photos/women-29.jpg",
+    "tag": "Áo kẻ không tay",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo kẻ không tay xanh rêu"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-29.jpg"
+    }
+  },
+  {
+    "id": "shorts-navy",
+    "name": "Quần short navy",
+    "category": "pants",
+    "type": "shorts",
+    "color": "navy",
+    "hex": "#233345",
+    "image": "./assets/photos/women-29.jpg",
+    "img": "./assets/photos/women-29.jpg",
+    "tag": "Quần short",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Quần short navy"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-29.jpg"
+    }
+  },
+  {
+    "id": "vest-blue",
+    "name": "Áo gile xanh dương",
+    "category": "tops",
+    "type": "vest",
+    "color": "blue",
+    "hex": "#6484a1",
+    "image": "./assets/photos/women-30.jpg",
+    "img": "./assets/photos/women-30.jpg",
+    "tag": "Áo gile",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Áo gile xanh dương"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-30.jpg"
+    }
+  },
+  {
+    "id": "jeans-gray",
+    "name": "Quần jeans xám",
+    "category": "pants",
+    "type": "jeans",
+    "color": "gray",
+    "hex": "#96969c",
+    "image": "./assets/photos/women-30.jpg",
+    "img": "./assets/photos/women-30.jpg",
+    "tag": "Quần jeans",
+    "desc": "Chọn món theo loại và màu bạn đang có; ảnh hiển thị toàn bộ cách phối để dễ hình dung.",
+    "items": [
+      "Quần jeans xám"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/women-30.jpg"
+    }
   },
   {
     "id": "hoodie-black",
@@ -206,14 +1390,17 @@
     "hex": "#303034",
     "image": "./assets/photos/black-jeans-hoodie.jpg",
     "img": "./assets/photos/black-jeans-hoodie.jpg",
-    "sourceUrl": "https://www.pinterest.com/pin/1131036893952756050/",
     "tag": "Hoodie",
-    "desc": "Ảnh outfit thật có áo khoác hoodie đen. Chọn món theo loại và màu bạn đang có; không cần đúng thương hiệu trong ảnh.",
+    "desc": "Món từ lựa chọn tủ đồ đã lưu trước đây.",
     "items": [
-      "Áo khoác hoodie đen",
-      "Ảnh toàn thân để nhìn tổng thể phối đồ",
-      "Màu có thể khác nhẹ theo ánh sáng; chất liệu chưa xác minh"
-    ]
+      "Áo khoác hoodie đen"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/black-jeans-hoodie.jpg"
+    }
   },
   {
     "id": "hoodie-white",
@@ -224,14 +1411,17 @@
     "hex": "#f0ece5",
     "image": "./assets/photos/white-hoodie-blue-jeans.jpg",
     "img": "./assets/photos/white-hoodie-blue-jeans.jpg",
-    "sourceUrl": "https://www.pinterest.com/pin/4593812441569827904/",
     "tag": "Hoodie",
-    "desc": "Ảnh outfit thật có áo hoodie trắng. Chọn món theo loại và màu bạn đang có; không cần đúng thương hiệu trong ảnh.",
+    "desc": "Món từ lựa chọn tủ đồ đã lưu trước đây.",
     "items": [
-      "Áo hoodie trắng",
-      "Ảnh toàn thân để nhìn tổng thể phối đồ",
-      "Màu có thể khác nhẹ theo ánh sáng; chất liệu chưa xác minh"
-    ]
+      "Áo hoodie trắng"
+    ],
+    "audiences": [
+      "men"
+    ],
+    "imagesByAudience": {
+      "men": "./assets/photos/white-hoodie-blue-jeans.jpg"
+    }
   },
   {
     "id": "denim-jacket-blue",
@@ -242,50 +1432,17 @@
     "hex": "#6484a1",
     "image": "./assets/photos/blue-denim-jacket.jpg",
     "img": "./assets/photos/blue-denim-jacket.jpg",
-    "sourceUrl": "https://www.pinterest.com/pin/1084171310331580352/",
     "tag": "Áo khoác jeans",
-    "desc": "Ảnh outfit thật có áo khoác jeans xanh. Chọn món theo loại và màu bạn đang có; không cần đúng thương hiệu trong ảnh.",
+    "desc": "Món từ lựa chọn tủ đồ đã lưu trước đây.",
     "items": [
-      "Áo khoác jeans xanh",
-      "Ảnh toàn thân để nhìn tổng thể phối đồ",
-      "Màu có thể khác nhẹ theo ánh sáng; chất liệu chưa xác minh"
-    ]
-  },
-  {
-    "id": "jacket-brown",
-    "name": "Áo khoác nâu",
-    "category": "outerwear",
-    "type": "jacket",
-    "color": "brown",
-    "hex": "#6d4d35",
-    "image": "./assets/photos/beige-trousers-brown-jacket.jpg",
-    "img": "./assets/photos/beige-trousers-brown-jacket.jpg",
-    "sourceUrl": "https://www.pinterest.com/pin/1130122100274089024/",
-    "tag": "Áo khoác",
-    "desc": "Ảnh outfit thật có áo khoác nâu. Chọn món theo loại và màu bạn đang có; không cần đúng thương hiệu trong ảnh.",
-    "items": [
-      "Áo khoác nâu",
-      "Ảnh toàn thân để nhìn tổng thể phối đồ",
-      "Màu có thể khác nhẹ theo ánh sáng; chất liệu chưa xác minh"
-    ]
-  },
-  {
-    "id": "vest-beige",
-    "name": "Áo gile be",
-    "category": "outerwear",
-    "type": "vest",
-    "color": "beige",
-    "hex": "#c4ae8b",
-    "image": "./assets/photos/beige-trousers-vest.jpg",
-    "img": "./assets/photos/beige-trousers-vest.jpg",
-    "sourceUrl": "https://www.pinterest.com/pin/1089167491167358065/",
-    "tag": "Gile",
-    "desc": "Ảnh outfit thật có áo gile be. Chọn món theo loại và màu bạn đang có; không cần đúng thương hiệu trong ảnh.",
-    "items": [
-      "Áo gile be",
-      "Ảnh toàn thân để nhìn tổng thể phối đồ",
-      "Màu có thể khác nhẹ theo ánh sáng; chất liệu chưa xác minh"
-    ]
+      "Áo khoác jeans xanh"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/blue-denim-jacket.jpg"
+    }
   },
   {
     "id": "overshirt-gray",
@@ -296,13 +1453,16 @@
     "hex": "#96969c",
     "image": "./assets/photos/gray-trousers-blazer.jpg",
     "img": "./assets/photos/gray-trousers-blazer.jpg",
-    "sourceUrl": "https://www.pinterest.com/pin/1125055550701020154/",
     "tag": "Sơ mi khoác",
-    "desc": "Ảnh outfit thật có áo sơ mi khoác xám. Chọn món theo loại và màu bạn đang có; không cần đúng thương hiệu trong ảnh.",
+    "desc": "Món từ lựa chọn tủ đồ đã lưu trước đây.",
     "items": [
-      "Áo sơ mi khoác xám",
-      "Ảnh toàn thân để nhìn tổng thể phối đồ",
-      "Màu có thể khác nhẹ theo ánh sáng; chất liệu chưa xác minh"
-    ]
+      "Áo sơ mi khoác xám"
+    ],
+    "audiences": [
+      "women"
+    ],
+    "imagesByAudience": {
+      "women": "./assets/photos/gray-trousers-blazer.jpg"
+    }
   }
 ]

@@ -10,6 +10,10 @@
   function options(select, entries) {
     select.replaceChildren(...entries.map(([value,label])=>{const option=document.createElement('option');option.value=value;option.textContent=label;return option;}));
   }
+  for(const [id,label] of Object.entries(core.styles)) {
+    const field=document.createElement('label'),checkbox=document.createElement('input');checkbox.type='checkbox';checkbox.name='styleId';checkbox.value=id;field.className='admin-check';field.append(checkbox,document.createTextNode(label));$('styleOptions').append(field);checkbox.addEventListener('change',invalidate);
+  }
+  $('recordAudience').addEventListener('change',invalidate);
   function nextId() { $('recordId').value='photo-'+(typeof crypto.randomUUID==='function' ? crypto.randomUUID() : Date.now()+'-'+Math.random().toString(16).slice(2)); }
   function invalidate() { $('approved').checked=false; }
   function groupChanged() {
@@ -32,14 +36,14 @@
   }
   function beginPhoto() {
     const token=++generation;
-    releasePreview();$('sourceUrl').value='';$('recordName').value='';invalidate();$('fullBodyConfirmed').checked=false;$('candidates').replaceChildren();
+    releasePreview();$('recordName').value='';$('recordAudience').value='';document.querySelectorAll('[name=styleId]').forEach(input=>input.checked=false);invalidate();$('fullBodyConfirmed').checked=false;$('candidates').replaceChildren();
     return token;
   }
   options(category,Object.entries(core.taxonomy).map(([value,group])=>[value,group.label]));
   options(color,Object.entries(core.colors).map(([value,labels])=>[value,labels[0]]));
   groupChanged();nextId();
   category.addEventListener('change',groupChanged);
-  for (const id of ['color','garmentType','sourceUrl','recordId','recordName','fullBodyConfirmed']) $(id).addEventListener('input',invalidate);
+  for (const id of ['color','garmentType','recordId','recordName','fullBodyConfirmed']) $(id).addEventListener('input',invalidate);
   async function openPhoto(selected,token) {
     if (!selected) return;
     const errors=core.validateFile(selected);
@@ -51,7 +55,7 @@
       if (image.naturalWidth*image.naturalHeight>32000000) throw new Error('Ảnh vượt 32 megapixel; hãy giảm kích thước trên máy.');
       file=selected;previewUrl=url;$('photoPreview').src=url;$('photoPreview').hidden=false;$('previewEmpty').hidden=true;
       syncPhotoControls();
-      status('Đã mở '+selected.name+'. Hãy đối chiếu nguồn và duyệt món cần phân loại.');
+      status('Đã mở '+selected.name+'. Hãy kiểm tra ảnh và duyệt món cần phân loại.');
       return true;
     } catch(error) {
       URL.revokeObjectURL(url);
@@ -88,8 +92,7 @@
       if (token!==generation) return;
       const selected=new File([blob],photo.filename,{type:blob.type});
       if (await openPhoto(selected,token)) {
-        $('sourceUrl').value=photo.sourceUrl;
-        $('libraryStatus').textContent='Đã mở '+photo.filename+' và điền link nguồn. Chưa duyệt nhãn hoặc ảnh toàn thân.';
+        $('libraryStatus').textContent='Đã mở '+photo.filename+' Chưa duyệt nhãn hoặc ảnh toàn thân.';
       } else $('libraryStatus').textContent='Ảnh thư viện không đọc được; hãy chọn ảnh khác hoặc ảnh trên máy.';
     } catch(error) {
       if (token===generation) $('libraryStatus').textContent='Không mở được ảnh. Thử lại hoặc chọn ảnh trên máy. '+error.message;
@@ -142,19 +145,18 @@
   function renderReview() {
     $('reviewCount').textContent=String(reviewed.length);$('exportJson').disabled=!reviewed.length;
     $('reviewList').replaceChildren(...reviewed.map(record=>{
-      const li=document.createElement('li'), info=document.createElement('div'), title=document.createElement('strong'), details=document.createElement('p'), source=document.createElement('a'), remove=document.createElement('button');
+      const li=document.createElement('li'), info=document.createElement('div'), title=document.createElement('strong'), details=document.createElement('p'), remove=document.createElement('button');
       title.textContent=record.name;
-      details.textContent=record.id+' · '+core.taxonomy[record.category].label+' / '+core.colors[record.color][0]+' / '+core.taxonomy[record.category].types[record.type][0]+' · '+record.image;
-      source.href=record.sourceUrl;source.target='_blank';source.rel='noopener noreferrer';source.textContent='Xem Pin nguồn';
+      details.textContent=record.id+' · '+(record.audience==='men'?'Nam':'Nữ')+' · '+record.styleIds.map(id=>core.styles[id]).join(', ')+' · '+core.taxonomy[record.category].label+' / '+core.colors[record.color][0]+' / '+core.taxonomy[record.category].types[record.type][0]+' · '+record.image;
       remove.type='button';remove.className='admin-button admin-button-secondary';remove.textContent='Bỏ';remove.setAttribute('aria-label','Bỏ bản ghi '+record.name);
       remove.addEventListener('click',()=>{reviewed=reviewed.filter(item=>item.id!==record.id);renderReview();status('Đã bỏ bản ghi khỏi danh sách xuất.');});
-      info.append(title,details,source);li.append(info,remove);return li;
+      info.append(title,details);li.append(info,remove);return li;
     }));
   }
   form.addEventListener('submit',event=>{
     event.preventDefault();
     if (!file) {status('Chọn một ảnh hợp lệ trước khi duyệt.');return;}
-    const record={id:$('recordId').value.trim(),sourceUrl:$('sourceUrl').value.trim(),category:category.value,type:type.value,color:color.value,name:$('recordName').value.trim(),approved:$('approved').checked,fullBodyConfirmed:$('fullBodyConfirmed').checked,image:file.name};
+    const record={id:$('recordId').value.trim(),audience:$('recordAudience').value,styleIds:[...document.querySelectorAll('[name=styleId]:checked')].map(input=>input.value),category:category.value,type:type.value,color:color.value,name:$('recordName').value.trim(),approved:$('approved').checked,fullBodyConfirmed:$('fullBodyConfirmed').checked,image:file.name};
     const errors=core.validateRecord(record);
     if (reviewed.some(item=>item.id===record.id)) errors.push('ID đã được thêm. Dùng ID khác hoặc bỏ bản ghi cũ.');
     if (errors.length) {status(errors.join(' '));return;}

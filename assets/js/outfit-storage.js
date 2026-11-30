@@ -28,7 +28,7 @@
     }
     function selection(value){
         if(!value||value.version!==1)return {occasion:'school',selectedItemIds:[]};
-        return {occasion:['school','work','presentation','social'].includes(value.occasion)?value.occasion:'school',selectedItemIds:[...new Set((Array.isArray(value.selectedItemIds)?value.selectedItemIds:[]).filter(x=>typeof x==='string'&&x.length<100))]};
+        return {...(['all','men','women'].includes(value.audience)?{audience:value.audience}:{}),occasion:['school','work','presentation','social','street'].includes(value.occasion)?value.occasion:'school',selectedItemIds:[...new Set((Array.isArray(value.selectedItemIds)?value.selectedItemIds:[]).filter(x=>typeof x==='string'&&x.length<100))]};
     }
     const key='stylemix_selection_v1';
     function readSelection(storage){return selection(createStore(storage).get(key,null));}

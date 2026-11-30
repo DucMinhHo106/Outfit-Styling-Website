@@ -8,36 +8,36 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/css/global.css?v=20261126">
-  <link rel="stylesheet" href="./assets/css/admin.css?v=20261126">
-  <script src="./assets/js/admin-core.js?v=20261126" defer></script>
-  <script src="./assets/js/admin.js?v=20261126" defer></script>
+  <link rel="stylesheet" href="./assets/css/global.css?v=20261130-release">
+  <link rel="stylesheet" href="./assets/css/admin.css?v=20261130-release">
+  <script src="./assets/js/style-taxonomy.js?v=20261130-release" defer></script>
+  <script src="./assets/js/admin-core.js?v=20261130-release" defer></script>
+  <script src="./assets/js/admin.js?v=20261130-release" defer></script>
 </head>
 <body class="admin-page">
   <header class="admin-header"><a class="admin-brand" href="./index.html">Style<span>MIX</span></a><a href="./index.html">← Về thư viện</a></header>
   <main class="admin-main">
     <p class="admin-eyebrow">DÀNH CHO NGƯỜI DUY TRÌ · CHUẨN BỊ CỤC BỘ</p>
-    <h1>Ảnh thật. Nhãn được duyệt.</h1>
-    <p class="admin-intro">Chọn ảnh toàn thân, đối chiếu nguồn rồi duyệt từng món theo thứ tự quần → áo → áo khoác. Công cụ xuất JSON để người duy trì áp dụng vào dự án; không tự đăng ảnh hay thay đổi thư viện đang chạy.</p>
+    <h1>Ảnh toàn thân. Nhãn được duyệt.</h1>
+    <p class="admin-intro">Chọn ảnh toàn thân và duyệt từng món theo thứ tự quần → áo → áo khoác. Công cụ xuất JSON để người duy trì áp dụng vào dự án; không tự đăng ảnh hay thay đổi thư viện đang chạy.</p>
     <noscript><p class="admin-notice">Cần bật JavaScript để chuẩn bị và xuất dữ liệu.</p></noscript>
     <form id="photoForm" class="admin-grid" novalidate>
       <section class="admin-panel" aria-labelledby="photoHeading">
-        <h2 id="photoHeading"><span>01</span> Ảnh &amp; nguồn</h2>
+        <h2 id="photoHeading"><span>01</span> Ảnh outfit</h2>
         <label for="photoFile">Ảnh outfit trên máy</label>
         <input id="photoFile" type="file" accept="image/jpeg,image/png,image/webp" aria-describedby="fileHelp">
         <p id="fileHelp" class="admin-help">JPEG, PNG, WebP · tối đa 12 MiB. Chỉ chọn ảnh thấy toàn bộ người và giày. Định dạng khác cần chuyển đổi trên máy trước.</p>
         <label for="libraryPhoto">Ảnh có sẵn trong thư viện</label>
         <select id="libraryPhoto" disabled><option value="">Đang tải danh sách ảnh…</option></select>
         <button id="openLibraryPhoto" class="admin-button admin-button-secondary" type="button" disabled>Mở ảnh thư viện</button>
-        <p id="libraryStatus" class="admin-help" role="status" aria-live="polite">Mở ảnh có sẵn và link nguồn để kiểm tra lại nhãn; không tự duyệt.</p>
+        <p id="libraryStatus" class="admin-help" role="status" aria-live="polite">Mở ảnh có sẵn để kiểm tra lại nhãn; không tự duyệt.</p>
         <div class="admin-preview"><img id="photoPreview" alt="Ảnh toàn thân đang chuẩn bị" hidden><p id="previewEmpty">Ảnh sẽ hiển thị trọn khung ở đây</p></div>
-        <label for="sourceUrl">Link Pin nguồn</label>
-        <input id="sourceUrl" type="url" placeholder="https://www.pinterest.com/pin/123/" autocomplete="off" required>
-        <p class="admin-help">Lưu link Pin gốc để truy nguyên. Công cụ không xác minh quyền sử dụng ảnh.</p>
-        <label class="admin-check"><input id="fullBodyConfirmed" type="checkbox"><span>Tôi đã đối chiếu đúng Pin nguồn và xác nhận ảnh toàn thân, thấy chân và giày.</span></label>
+        <label class="admin-check"><input id="fullBodyConfirmed" type="checkbox"><span>Tôi đã kiểm tra và xác nhận ảnh toàn thân, thấy chân và giày.</span></label>
       </section>
       <section class="admin-panel" aria-labelledby="labelsHeading">
         <h2 id="labelsHeading"><span>02</span> Chọn món &amp; duyệt nhãn</h2>
+        <label for="recordAudience">Thư viện</label><select id="recordAudience" required><option value="">Chọn Nam hoặc Nữ</option><option value="men">Nam</option><option value="women">Nữ</option></select>
+        <fieldset class="admin-style-fields"><legend>Phong cách (chọn ít nhất một)</legend><div id="styleOptions"></div></fieldset>
         <label for="category">Nhóm trang phục</label><select id="category"></select>
         <div class="admin-fields"><div><label for="color">Màu</label><select id="color"></select></div><div><label for="garmentType">Loại</label><select id="garmentType"></select></div></div>
         <div class="admin-model">
@@ -50,7 +50,7 @@
         </div>
         <label for="recordId">ID bản ghi</label><input id="recordId" maxlength="80" autocomplete="off" required>
         <label for="recordName">Tên mô tả món đã chọn</label><input id="recordName" maxlength="160" placeholder="Ví dụ: Quần jeans xanh dáng thẳng" required>
-        <label class="admin-check"><input id="approved" type="checkbox"><span>Tôi đã kiểm tra ảnh và duyệt đúng nhóm, màu, loại và tên mô tả; đã sửa mọi gợi ý sai.</span></label>
+        <label class="admin-check"><input id="approved" type="checkbox"><span>Tôi đã kiểm tra ảnh và duyệt đúng Nam/Nữ, phong cách, món, màu, loại và tên mô tả; đã sửa mọi gợi ý sai.</span></label>
         <button class="admin-button" type="submit">Thêm bản ghi đã duyệt</button>
       </section>
     </form>

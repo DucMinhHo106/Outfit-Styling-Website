@@ -38,3 +38,11 @@ Yêu cầu mới thay thế lựa chọn SVG của bản duyệt: 12 ảnh Pinte
 Admin CLIP cục bộ đã chạy trên browser: ảnh quần đen trả 5 nhãn ứng viên; sửa chọn quần tây đen và duyệt thành công 1 bản ghi. Không tự xuất bản; xuất JSON bàn giao cùng ảnh. Ảnh mới phải có nguồn, xác nhận toàn thân và nhãn đã duyệt.
 Review độc lập phát hiện 3 Important: sai nhãn áo xám/thiếu áo trong, màu home chỉ xét món đầu, modal cắt ảnh. Đã sửa; hồi quy FAIL→PASS, suite 47/47, static 9 HTML/169 refs/0 lỗi. Đã kiểm tra mobile360 không tràn ngang và desktop1280, quần jeans xanh riêng trả 5 bộ còn thiếu áo. Giữ server8017 phục vụ kiểm tra.
 Người dùng đã yêu cầu merge main, push repo cũ và deploy trực tiếp; lựa chọn chờ duyệt trước đây không còn áp dụng. Giới hạn quyền ảnh được ghi rõ nguồn, chưa xác minh giấy phép; không khẳng định ảnh thuộc sở hữu StyleMIX.
+
+## Nam/Nữ và phong cách — kiểm tra bản phát hành
+
+60 outfit toàn thân: 30 Nam, 30 Nữ; 60 hash ảnh và 60 tổ hợp món phân biệt. Catalog 68 món bao gồm 4 món tương thích dữ liệu cũ. 5 phong cách; giao diện bỏ nhóm danh mục áo/quần/áo khoác và link nguồn ảnh. Các phát hiện review về matcher Dạo phố, chuyển ID cũ, schema admin và ảnh cắt chân đã sửa; thêm hồi quy FAIL → PASS. Không gọi đây là reviewer tái duyệt.
+
+Browser: Nam/Nữ hiển thị 30 bộ mỗi bên; kết hợp phong cách/từ khóa/màu hoạt động. Chọn Nam + Dạo phố + áo khoác nâu + áo thun xám + quần dài đen có 1 bộ Có thể mặc ngay; lưu và bỏ yêu thích hoạt động. Admin mở men-05, duyệt Nam/Công sở/áo dài tay/đỏ rượu, danh sách có 1 bản ghi và nút xuất được bật. Mobile 360×800 không tràn ngang. Các nguồn có cả hình phong cách AI; không khẳng định tất cả ảnh là ảnh chụp thật hoặc đã xác minh giấy phép.
+
+Xác minh cuối: 69/69 tests PASS; 11 HTML, 150 tham chiếu nội bộ, 0 lỗi; toàn bộ JS qua node --check.

@@ -7,9 +7,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="./assets/css/global.css?v=20261126"/>
-  <link rel="stylesheet" href="./assets/css/home.css?v=20261126"/>
-  <link rel="stylesheet" href="./assets/css/wardrobe.css?v=20261126"/>
+  <link rel="stylesheet" href="./assets/css/global.css?v=20261130-release"/>
+  <link rel="stylesheet" href="./assets/css/home.css?v=20261130-release"/>
+  <link rel="stylesheet" href="./assets/css/wardrobe.css?v=20261130-release"/>
   <meta name="description" content="Tìm bộ phối mẫu cơ bản từ những món bạn có. Gợi ý rõ đồ đã có, món thay thế và phần còn thiếu cho đi học, công sở hoặc đi chơi."/>
   <meta property="og:title" content="StyleMIX — Mix &amp; Match Your Style"/>
   <meta property="og:description" content="Tìm bộ phối mẫu cơ bản từ những món bạn có. Gợi ý rõ đồ đã có, món thay thế và phần còn thiếu cho đi học, công sở hoặc đi chơi."/>
@@ -53,9 +53,9 @@
     </a>
     <div class="nav__links">
       <a href="./index.html#wardrobe">Phối đồ</a>
-      <a href="./ao.html">Áo</a>
-      <a href="./quan.html">Quần</a>
-      <a href="./ao-khoac.html">Áo khoác</a>
+      <a href="./nam.html">Nam</a>
+      <a href="./nu.html">Nữ</a>
+
 
             <a href="./yeu-thich.html">Yêu Thích</a>
     </div>
@@ -95,8 +95,10 @@
         <h2 class="section-title" id="wardrobeTitle">Hôm nay <span class="accent">mặc gì?</span></h2>
         <p>Chọn nơi bạn đến và một vài món trong tủ. StyleMIX tìm bộ mẫu cơ bản và chỉ rõ món đã có, món thay thế hoặc còn thiếu.</p>
       </div>
+      <nav class="library-links" aria-label="Thư viện outfit"><a href="./nam.html">Nam</a><a href="./nu.html">Nữ</a></nav>
       <div class="wardrobe__controls">
-        <label for="outfitOccasion">Bạn chuẩn bị đi đâu?<select id="outfitOccasion"><option value="school">Đi học</option><option value="work">Đi làm</option><option value="presentation">Thuyết trình / phỏng vấn</option><option value="social">Đi chơi</option></select></label>
+        <label for="outfitAudience">Thư viện<select id="outfitAudience"><option value="all">Nam và Nữ</option><option value="men">Nam</option><option value="women">Nữ</option></select></label>
+        <label for="outfitOccasion">Phong cách<select id="outfitOccasion"><option value="school">Đi học</option><option value="work">Công sở</option><option value="presentation">Thuyết trình / phỏng vấn</option><option value="social">Đi chơi</option><option value="street">Dạo phố</option></select></label>
         <button type="button" class="btn btn--ghost" id="clearSelection">Xóa lựa chọn</button>
       </div>
       <p class="wardrobe-note">Bạn có thể chỉ chọn một món. Không cần có tất cả món trong mẫu; web sẽ ghi rõ phần còn thiếu.</p>
@@ -137,20 +139,20 @@
       <div class="trending__slider reveal">
         <div class="trending__track" id="trendingTrack">
           <div class="trending__slide" id="style-streetwear">
-            <div class="slide__content"><span class="tag tag--red">Phong cách</span><h3 class="slide__title">STREETWEAR<br/>BOLD</h3><p class="slide__desc">Phong cách đường phố năng động, tự do, thể hiện cá tính mạnh mẽ với những item oversized và màu sắc táo bạo.</p><button class="btn btn--sm" onclick="openStyleModal('streetwear')">Khám phá style này →</button></div>
-            <div class="slide__img"><img src="./assets/photos/black-jeans-hoodie.jpg" alt="Streetwear" loading="lazy"/></div>
+            <div class="slide__content"><span class="tag tag--red">Phong cách</span><h3 class="slide__title">Dạo phố</h3><p class="slide__desc">Phối thoải mái để đi dạo, gặp bạn bè và sinh hoạt hằng ngày.</p><button class="btn btn--sm" onclick="openStyleModal('streetwear')">Khám phá style này →</button></div>
+            <div class="slide__img"><img src="./assets/photos/men-23.jpg" alt="Streetwear" loading="lazy"/></div>
           </div>
           <div class="trending__slide" id="style-minimal">
-            <div class="slide__content"><span class="tag tag--red">Phong cách</span><h3 class="slide__title">MINIMAL<br/>CHIC</h3><p class="slide__desc">Tối giản nhưng tinh tế — những tông màu trung tính kết hợp cắt may hoàn hảo tạo nên vẻ đẹp vượt thời gian.</p><button class="btn btn--sm" onclick="openStyleModal('minimal')">Khám phá style này →</button></div>
-            <div class="slide__img"><img src="./assets/photos/white-shirt-black-trousers.jpg" alt="Minimal" loading="lazy"/></div>
+            <div class="slide__content"><span class="tag tag--red">Phong cách</span><h3 class="slide__title">Công sở</h3><p class="slide__desc">Gợi ý bộ gọn gàng, dễ điều chỉnh theo quy định nơi làm việc.</p><button class="btn btn--sm" onclick="openStyleModal('minimal')">Khám phá style này →</button></div>
+            <div class="slide__img"><img src="./assets/photos/women-06.jpg" alt="Minimal" loading="lazy"/></div>
           </div>
           <div class="trending__slide" id="style-vintage">
-            <div class="slide__content"><span class="tag tag--red">Phong cách</span><h3 class="slide__title">VINTAGE<br/>REVIVAL</h3><p class="slide__desc">Phong cách vintage hoài cổ trở lại mạnh mẽ với các hoạ tiết retro và chất liệu denim cổ điển đầy cuốn hút.</p><button class="btn btn--sm" onclick="openStyleModal('vintage')">Khám phá style này →</button></div>
-            <div class="slide__img"><img src="./assets/photos/beige-trousers-brown-jacket.jpg" alt="Vintage" loading="lazy"/></div>
+            <div class="slide__content"><span class="tag tag--red">Phong cách</span><h3 class="slide__title">Đi học</h3><p class="slide__desc">Bộ phối dễ áp dụng cho ngày được mặc tự do, ưu tiên quy định của trường.</p><button class="btn btn--sm" onclick="openStyleModal('vintage')">Khám phá style này →</button></div>
+            <div class="slide__img"><img src="./assets/photos/men-03.jpg" alt="Vintage" loading="lazy"/></div>
           </div>
           <div class="trending__slide" id="style-sporty">
-            <div class="slide__content"><span class="tag tag--red">Phong cách</span><h3 class="slide__title">SPORTY<br/>LUXE</h3><p class="slide__desc">Kết hợp giữa phong cách thể thao hiện đại và luxury fashion — năng động nhưng vẫn sang trọng mọi lúc mọi nơi.</p><button class="btn btn--sm" onclick="openStyleModal('sporty')">Khám phá style này →</button></div>
-            <div class="slide__img"><img src="./assets/photos/white-hoodie-blue-jeans.jpg" alt="Sporty" loading="lazy"/></div>
+            <div class="slide__content"><span class="tag tag--red">Phong cách</span><h3 class="slide__title">Đi chơi</h3><p class="slide__desc">Chọn bộ thoải mái cho cuối tuần và những buổi hẹn cùng bạn bè.</p><button class="btn btn--sm" onclick="openStyleModal('sporty')">Khám phá style này →</button></div>
+            <div class="slide__img"><img src="./assets/photos/women-29.jpg" alt="Sporty" loading="lazy"/></div>
           </div>
         </div>
       </div>
@@ -175,21 +177,22 @@
     <div class="footer__inner">
       <div class="footer__grid reveal">
         <div><div class="footer__logo"><span class="accent">Style</span>MIX</div><p class="footer__tagline">Thư viện outfit toàn thân, gợi ý từ quần áo bạn đang có</p></div>
-        <div class="footer__col"><h4>Danh mục</h4><a href="./ao.html">Áo</a><a href="./quan.html">Quần</a><a href="./ao-khoac.html">Áo khoác</a><a href="./index.html#wardrobe">Chọn đồ đang có</a></div>
-        <div class="footer__col"><h4>Styles</h4><a href="./index.html#style-streetwear">Streetwear</a><a href="./index.html#style-minimal">Minimal</a><a href="./index.html#style-vintage">Vintage</a><a href="./index.html#style-sporty">Sporty</a></div>
+        <div class="footer__col"><h4>Danh mục</h4><a href="./nam.html">Nam</a><a href="./nu.html">Nữ</a><a href="./index.html#wardrobe">Chọn đồ đang có</a></div>
+        <div class="footer__col"><h4>Styles</h4><a href="./index.html#style-streetwear">Dạo phố</a><a href="./index.html#style-minimal">Công sở</a><a href="./index.html#style-vintage">Đi học</a><a href="./index.html#style-sporty">Đi chơi</a></div>
         <div class="footer__col"><h4>Hỗ trợ</h4><a href="./thong-tin.html#about">Về chúng tôi</a><a href="./thong-tin.html#contact">Liên hệ</a><a href="./thong-tin.html#usage">Điều khoản</a><a href="./thong-tin.html#privacy">Bảo mật</a></div>
       </div>
       <div class="footer__bottom">© 2026 StyleMIX. All rights reserved.</div>
     </div>
   </footer>
 
-  <script src="./assets/js/catalog-filter.js?v=20261126"></script>
-  <script src="./assets/js/outfit-storage.js?v=20261126"></script>
-  <script src="./assets/js/global.js?v=20261126"></script>
-  <script src="./assets/js/home.js?v=20261126"></script>
-  <script src="./assets/js/admin-core.js?v=20261126"></script>
-  <script src="./assets/js/outfit-data.js?v=20261126"></script>
-  <script src="./assets/js/outfit-matcher.js?v=20261126"></script>
-  <script src="./assets/js/outfit-picker.js?v=20261126"></script>
+  <script src="./assets/js/catalog-filter.js?v=20261130-release"></script>
+  <script src="./assets/js/outfit-storage.js?v=20261130-release"></script>
+  <script src="./assets/js/global.js?v=20261130-release"></script>
+  <script src="./assets/js/home.js?v=20261130-release"></script>
+  <script src="./assets/js/style-taxonomy.js?v=20261130-release"></script>
+  <script src="./assets/js/admin-core.js?v=20261130-release"></script>
+  <script src="./assets/js/outfit-data.js?v=20261130-release"></script>
+  <script src="./assets/js/outfit-matcher.js?v=20261130-release"></script>
+  <script src="./assets/js/outfit-picker.js?v=20261130-release"></script>
 </body>
 </html>

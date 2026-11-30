@@ -1,17 +1,20 @@
 (function(root){
     'use strict';
     function updateSelection(state,action){
-        const next={occasion:state.occasion,selectedItemIds:[...state.selectedItemIds]};
-        if(action.type==='occasion'&&['school','work','presentation','social'].includes(action.value))next.occasion=action.value;
+        const next={...(state.audience?{audience:state.audience}:{}),occasion:state.occasion,selectedItemIds:[...state.selectedItemIds]};
+        if(action.type==='occasion'&&['school','work','presentation','social','street'].includes(action.value))next.occasion=action.value;
+        if(action.type==='audience'&&['all','men','women'].includes(action.value))next.audience=action.value;
         if(action.type==='toggle'&&typeof action.id==='string')next.selectedItemIds=next.selectedItemIds.includes(action.id)?next.selectedItemIds.filter(id=>id!==action.id):[...next.selectedItemIds,action.id];
         if(action.type==='clear')next.selectedItemIds=[];
         return next;
     }
-    if(typeof module!=='undefined')module.exports={updateSelection};
+    function migrateSelectionIds(ids,known){const aliases={'trousers-black':'pants-black','trousers-gray':'pants-gray','trousers-beige':'pants-beige'};return [...new Set((Array.isArray(ids)?ids:[]).map(id=>aliases[id]||id).filter(id=>known.has(id)))];}
+    if(typeof module!=='undefined')module.exports={updateSelection,migrateSelectionIds};
     if(!root.document)return;
     document.addEventListener('DOMContentLoaded',function(){
         const host=document.getElementById('wardrobe');if(!host)return;
         const status=document.getElementById('wardrobeStatus'),picker=document.getElementById('itemPicker'),results=document.getElementById('outfitResults'),selected=document.getElementById('selectedItems');
+        const audience=document.getElementById('outfitAudience');
         const occasion=document.getElementById('outfitOccasion'),clear=document.getElementById('clearSelection'),find=document.getElementById('findOutfits'),retry=document.getElementById('retryOutfits');
         const store=root.OutfitStorage.store;
         let state=root.OutfitStorage.selection(store.get(root.OutfitStorage.key,null)),catalog=[],templates=[];
@@ -24,7 +27,7 @@
             renderSelection();renderResults();
         }
         function renderSelection(){
-            occasion.value=state.occasion;
+            occasion.value=state.occasion;if(audience)audience.value=state.audience||'all';
             picker.querySelectorAll('[data-item-id]').forEach(button=>{
                 const active=state.selectedItemIds.includes(button.dataset.itemId);button.setAttribute('aria-pressed',String(active));button.classList.toggle('active',active);
             });
@@ -37,32 +40,22 @@
         }
         function makePicker(){
             picker.replaceChildren();
-            const groups=[['Quần','pants'],['Áo','tops'],['Áo khoác','outerwear']];
-            groups.forEach(([label,category],index)=>{
-                const group=document.createElement('details');group.className='picker-group';group.open=index===0;
-                group.append(text('summary',label));
-                const filters=document.createElement('div');filters.className='picker-filters';
-                const list=document.createElement('div');list.className='picker-items';
-                const data=catalog.filter(item=>item.category===category);
-                const colorSelect=document.createElement('select'),typeSelect=document.createElement('select');
-                for(const [select,name,values] of [[colorSelect,'Màu '+label.toLowerCase(),['all',...new Set(data.map(x=>x.color))]],[typeSelect,'Loại '+label.toLowerCase(),['all',...new Set(data.map(x=>x.type))]]]){
-                    const field=text('label',name);select.setAttribute('aria-label',name);
-                    for(const value of values){const option=document.createElement('option');option.value=value;option.textContent=value==='all'?'Tất cả':select===colorSelect?(root.StyleMixAdmin.colors[value]?.[0]||value):(root.StyleMixAdmin.taxonomy[category].types[value]?.[0]||value);select.append(option);}
-                    field.append(select);filters.append(field);
+            const group=document.createElement('details');group.className='picker-group';group.open=true;
+            group.append(text('summary','Chọn món đang có'));
+            const filters=document.createElement('div');filters.className='picker-filters';
+            const field=text('label','Tìm món trong tủ'),search=document.createElement('input');search.type='search';search.placeholder='Ví dụ: sơ mi trắng, jeans xanh';search.setAttribute('aria-label','Tìm món đang có');field.append(search);filters.append(field);
+            const list=document.createElement('div');list.className='picker-items';
+            function renderGroup(){
+                const data=catalog.filter(item=>!state.audience||state.audience==='all'||item.audiences.includes(state.audience));
+                const filtered=root.CatalogFilter.filterItems(data,{query:search.value});list.replaceChildren();
+                for(const item of filtered){
+                    const button=document.createElement('button');button.type='button';button.className='picker-item';button.dataset.itemId=item.id;button.setAttribute('aria-pressed',String(state.selectedItemIds.includes(item.id)));button.classList.toggle('active',state.selectedItemIds.includes(item.id));
+                    const image=document.createElement('img');image.src=item.imagesByAudience?.[state.audience]||item.image;image.alt='Bộ phối có '+item.name.toLowerCase();image.loading='lazy';image.width=150;image.height=220;
+                    button.append(image,text('span',item.name));button.addEventListener('click',()=>change({type:'toggle',id:item.id}));list.append(button);
                 }
-                function renderGroup(){
-                    list.replaceChildren();
-                    const filtered=root.CatalogFilter.filterGarments(data,{category,color:colorSelect.value,type:typeSelect.value});
-                    for(const item of filtered){
-                        const button=document.createElement('button');button.type='button';button.className='picker-item';button.dataset.itemId=item.id;button.setAttribute('aria-pressed',String(state.selectedItemIds.includes(item.id)));button.classList.toggle('active',state.selectedItemIds.includes(item.id));
-                        const image=document.createElement('img');image.src=item.image;image.alt='Outfit có '+item.name.toLowerCase();image.loading='lazy';image.width=150;image.height=220;
-                        button.append(image,text('span',item.name));button.addEventListener('click',()=>change({type:'toggle',id:item.id}));list.append(button);
-                    }
-                    if(!filtered.length)list.append(text('p','Chưa có ảnh theo màu và loại này. Đổi một điều kiện để xem tiếp.','wardrobe-note'));
-                }
-                colorSelect.addEventListener('change',renderGroup);typeSelect.addEventListener('change',renderGroup);renderGroup();
-                group.append(filters,list);picker.append(group);
-            });
+                if(!filtered.length)list.append(text('p','Chưa có món phù hợp. Đổi từ khóa để xem tiếp.','wardrobe-note'));
+            }
+            search.addEventListener('input',renderGroup);renderGroup();group.append(filters,list);picker.append(group);
         }
         function slotNames(template,slotIds){return slotIds.map(id=>{const slot=template.requiredSlots.find(s=>s.id===id);return slot.acceptedItemIds.map(item=>itemsById.get(item)?.name).filter(Boolean).join(' hoặc ');});}
         function notesFor(template,entry){
@@ -75,7 +68,7 @@
         }
         function renderCard(template,entry){
             const card=document.createElement('article');card.className='template-card';card.dataset.templateId=template.id;
-            const image=document.createElement('img');image.src=template.image;image.alt='Minh họa '+template.items.join(', ');image.loading='lazy';image.width=660;image.height=410;
+            const image=document.createElement('img');image.src=template.image;image.alt='Bộ phối '+template.items.join(', ');image.loading='lazy';image.width=660;image.height=410;
             const body=document.createElement('div');body.className='template-card__body';body.append(text('h4',template.title));
             for(const note of notesFor(template,entry))body.append(text('p',note,'template-card__note'));
             const actions=document.createElement('div');actions.className='template-card__actions';
@@ -87,11 +80,12 @@
             results.replaceChildren();const hasSelection=state.selectedItemIds.length>0;
             let count=0;
             if(!hasSelection){
-                const list=templates.filter(t=>t.occasions.includes(state.occasion));count=list.length;
+                const available=templates.filter(t=>!state.audience||state.audience==='all'||t.audience===state.audience);
+                const list=available.filter(t=>t.occasions.includes(state.occasion));count=list.length;
                 results.append(text('h3','Bộ mẫu theo hoàn cảnh — chưa đối chiếu tủ đồ','result-heading'));
                 const grid=document.createElement('div');grid.className='template-grid';list.forEach(t=>grid.append(renderCard(t,null)));results.append(grid);
             }else{
-                const matches=root.OutfitMatcher.matchTemplates(templates,state.selectedItemIds,state.occasion);
+                const matches=root.OutfitMatcher.matchTemplates(templates.filter(t=>!state.audience||state.audience==='all'||t.audience===state.audience),state.selectedItemIds,state.occasion);
                 for(const [key,label] of [['ready','Có thể mặc ngay'],['alternatives','Có thể thay thế'],['incomplete','Còn thiếu món']]){
                     const list=matches[key];count+=list.length;if(!list.length)continue;
                     results.append(text('h3',label+' · '+list.length,'result-heading'));
@@ -107,10 +101,11 @@
                 [catalog,templates]=responses;
                 if(root.OutfitData.validateTemplates(templates,catalog).length)throw new Error('Thư viện không hợp lệ');
                 templates=templates.map(template=>({...template,alternativeNotes:root.OutfitData.describeAlternatives(template,catalog)}));
-                itemsById=new Map(catalog.map(x=>[x.id,x]));templatesById=new Map(templates.map(x=>[x.id,x]));state.selectedItemIds=state.selectedItemIds.filter(id=>itemsById.has(id));
+                itemsById=new Map(catalog.map(x=>[x.id,x]));templatesById=new Map(templates.map(x=>[x.id,x]));state.selectedItemIds=migrateSelectionIds(state.selectedItemIds,itemsById);store.set(root.OutfitStorage.key,{...state,version:1});
                 makePicker();renderSelection();renderResults();find.disabled=false;
             }catch{status.textContent='Chưa tải được thư viện. Hãy kiểm tra kết nối và thử lại.';retry.hidden=false;}
         }
+        audience?.addEventListener('change',()=>{change({type:'audience',value:audience.value});makePicker();});
         occasion.addEventListener('change',()=>change({type:'occasion',value:occasion.value}));clear.addEventListener('click',()=>change({type:'clear'}));retry.addEventListener('click',load);
         find.addEventListener('click',()=>{renderResults();results.scrollIntoView({behavior:root.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});results.focus({preventScroll:true});});
         document.addEventListener('stylemix:likes-changed',()=>{results.querySelectorAll('[data-save-template]').forEach(button=>{const saved=root.isOutfitSaved(button.dataset.saveTemplate);button.textContent=saved?'Đã lưu':'Lưu bộ';button.setAttribute('aria-pressed',String(saved));});});

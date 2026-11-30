@@ -25,3 +25,9 @@ Image licensing, physical mobile devices and production behavior were not judged
 
 ## Review bổ sung ảnh thật / admin
 Reviewer đọc toàn bộ diff so với54c5f33, kiểm ảnh và chạy suite. Ba Important đã xử lý: sơ mi khoác xám thay nhãn blazer và bổ sung áo trong trắng; màu outfit chứa mọi màu của món thiết yếu; modal chung dùng contain. Thêm 3 hồi quy, quan sát FAIL→PASS. Các minor đã sửa: xóa nguồn/tên khi đổi ảnh, README cập nhật, downloader giữ timestamp và gắn duyệt với hash đã đối chiếu. Browser CLIP chạy thành công; không xem đó là tự phân loại chính xác hoặc quyền ảnh đã xác minh.
+
+## Nam/Nữ và phong cách — kiểm tra bản phát hành
+
+60 outfit toàn thân: 30 Nam, 30 Nữ; 60 hash ảnh và 60 tổ hợp món phân biệt. Catalog 68 món bao gồm 4 món tương thích dữ liệu cũ. 5 phong cách; giao diện bỏ nhóm danh mục áo/quần/áo khoác và link nguồn ảnh. Các phát hiện review về matcher Dạo phố, chuyển ID cũ, schema admin và ảnh cắt chân đã sửa; thêm hồi quy FAIL → PASS. Không gọi đây là reviewer tái duyệt.
+
+Browser: Nam/Nữ hiển thị 30 bộ mỗi bên; kết hợp phong cách/từ khóa/màu hoạt động. Chọn Nam + Dạo phố + áo khoác nâu + áo thun xám + quần dài đen có 1 bộ Có thể mặc ngay; lưu và bỏ yêu thích hoạt động. Admin mở men-05, duyệt Nam/Công sở/áo dài tay/đỏ rượu, danh sách có 1 bản ghi và nút xuất được bật. Mobile 360×800 không tràn ngang. Các nguồn có cả hình phong cách AI; không khẳng định tất cả ảnh là ảnh chụp thật hoặc đã xác minh giấy phép.

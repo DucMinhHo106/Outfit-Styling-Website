@@ -1,0 +1,1047 @@
+TAP version 13
+# Subtest: library contains thirty different full-body outfits per audience
+not ok 1 - library contains thirty different full-body outfits per audience
+  ---
+  duration_ms: 16.0666
+  type: 'test'
+  location: 'C:\\Users\\LENOVO\\.codex\\.chatgpt-projects\\g-p-69ef37583ddc8191b82e124bf0f55e7f\\outfit-styling-upgrade\\tests\\photo-library.test.cjs:3:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+
+    12 !== 60
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 60
+  actual: 12
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\photo-library.test.cjs:5:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: layered outfits require an inner top as well as outerwear
+not ok 2 - layered outfits require an inner top as well as outerwear
+  ---
+  duration_ms: 0.7133
+  type: 'test'
+  location: 'C:\\Users\\LENOVO\\.codex\\.chatgpt-projects\\g-p-69ef37583ddc8191b82e124bf0f55e7f\\outfit-styling-upgrade\\tests\\photo-library.test.cjs:10:1'
+  failureType: 'testCodeFailure'
+  error: 'photo-white-hoodie-blue-jeans'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\photo-library.test.cjs:12:89)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: public libraries contain no image source URLs
+not ok 3 - public libraries contain no image source URLs
+  ---
+  duration_ms: 4.9132
+  type: 'test'
+  location: 'C:\\Users\\LENOVO\\.codex\\.chatgpt-projects\\g-p-69ef37583ddc8191b82e124bf0f55e7f\\outfit-styling-upgrade\\tests\\photo-library.test.cjs:14:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input was expected to not match the regular expression /pinterest\.com|instagram\.com|pinimg\.com|sourceUrl|imageUrl/. Input:
+
+    '[\n' +
+      '  {\n' +
+      '    "id": "photo-black-trousers",\n' +
+      '    "title": "Áo thun đen và quần vải đen",\n' +
+      '    "name": "Áo thun đen và quần vải đen",\n' +
+      '    "occasions": [\n' +
+      '      "school",\n' +
+      '      "work",\n' +
+      '      "social"\n' +
+      '    ],\n' +
+      '    "image": "./assets/photos/black-trousers.jpg",\n' +
+      '    "img": "./assets/photos/black-trousers.jpg",\n' +
+      '    "imageSource": "https://www.pinterest.com/pin/661325526579466558/",\n' +
+      '    "sourceUrl": "https://www.pinterest.com/pin/661325526579466558/",\n' +
+      '    "fullBodyReviewed": true,\n' +
+      '    "requiredSlots": [\n' +
+      '      {\n' +
+      '        "id": "top",\n' +
+      '        "acceptedItemIds": [\n' +
+      '          "tee-black"\n' +
+      '        ],\n' +
+      '        "substituteItemIds": []\n' +
+      '      },\n' +
+      '      {\n' +
+      '        "id": "bottom",\n' +
+      '        "acceptedItemIds": [\n' +
+      '          "trousers-black"\n' +
+      '        ],\n' +
+      '        "substituteItemIds": []\n' +
+      '      }\n' +
+      '    ],\n' +
+      '    "optionalItems": [],\n' +
+      '    "instructions": [\n' +
+      '      "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",\n' +
+      '      "Đi học: chỉ áp dụng vào ngày trường cho mặc tự do; ưu tiên quy định đồng phục của trường.",\n' +
+      '      "Đi làm: kiểm tra quy định công sở; áo thun, jeans hoặc sneaker chỉ phù hợp nơi cho ăn mặc thoải mái.",\n' +
+      '      "Giày và phụ kiện trong ảnh chỉ giúp hình dung tổng thể; không phải điều kiện lọc hoặc món bắt buộc trong ứng dụng."\n' +
+      '    ],\n' +
+      '    "editorialOrder": 0,\n' +
+      '    "tag": "Phối đồ cơ bản",\n' +
+      '    "color": [\n' +
+      '      "black"\n' +
+      '    ],\n' +
+      '    "desc": "Outfit toàn thân được tuyển chọn từ Pinterest. Nhãn màu và loại đồ đã đối chiếu với ảnh; nguồn ảnh ở phần chi tiết.",\n' +
+      '    "items": [\n' +
+      '      "Áo thun đen",\n' +
+      '      "Quần vải đen"\n' +
+      '    ]\n' +
+      '  },\n' +
+      '  {\n' +
+      '    "id": "photo-black-jeans-hoodie",\n' +
+      '    "title": "Hoodie đen và jeans đen",\n' +
+      '    "name": "Hoodie đen và jeans đen",\n' +
+      '    "occasions": [\n' +
+      '      "school",\n' +
+      '      "social"\n' +
+      '    ],\n' +
+      '    "image": "./assets/photos/black-jeans-hoodie.jpg",\n' +
+      '    "img": "./assets/photos/black-jeans-hoodie.jpg",\n' +
+      '    "imageSource": "https://www.pinterest.com/pin/1131036893952756050/",\n' +
+      '    "sourceUrl": "https://www.pinterest.com/pin/1131036893952756050/",\n' +
+      '    "fullBodyReviewed": true,\n' +
+      '    "requiredSlots": [\n' +
+      '      {\n' +
+      '        "id": "top",\n' +
+      '        "acceptedItemIds": [\n' +
+      '          "tee-white"\n' +
+      '        ],\n' +
+      '        "substituteItemIds": [\n' +
+      '          "tee-black"\n' +
+      '        ]\n' +
+      '      },\n' +
+      '      {\n' +
+      '        "id": "bottom",\n' +
+      '        "acceptedItemIds": [\n' +
+      '          "jeans-black"\n' +
+      '        ],\n' +
+      '        "substituteItemIds": []\n' +
+      '      },\n' +
+      '      {\n' +
+      '        "id": "outerwear",\n' +
+      '        "acceptedItemIds": [\n' +
+      '          "hoodie-black"\n' +
+      '        ],\n' +
+      '        "substituteItemIds": []\n' +
+      '      }\n' +
+      '    ],\n' +
+      '    "optionalItems": [],\n' +
+      '    "instructions": [\n' +
+      '      "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",\n' +
+      '      "Đi học: chỉ áp dụng vào ngày trường cho mặc tự do; ưu tiên quy định đồng phục của trường.",\n' +
+      '      "Giày và phụ kiện trong ảnh chỉ giúp hình dung tổng thể; không phải điều kiện lọc hoặc món bắt buộc trong ứng dụng."\n' +
+      '    ],\n' +
+      '    "editorialOrder": 1,\n' +
+      '    "tag": "Phối đồ cơ bản",\n' +
+      '    "color": [\n' +
+      '      "white",\n' +
+      '      "black"\n' +
+      '    ],\n' +
+      '    "desc": "Outfit toàn thân được tuyển chọn từ Pinterest. Nhãn màu và loại đồ đã đối chiếu với ảnh; nguồn ảnh ở phần chi tiết.",\n' +
+      '    "items": [\n' +
+      '      "Áo thun trắng",\n' +
+      '      "Quần jeans đen",\n' +
+      '      "Áo khoác hoodie đen"\n' +
+      '    ]\n' +
+      '  },\n' +
+      '  {\n' +
+      '    "id": "photo-blue-jeans-green-tee",\n' +
+      '    "title": "Áo thun xanh lá và jeans xanh",\n' +
+      '    "name": "Áo thun xanh lá và jeans xanh",\n' +
+      '    "occasions": [\n' +
+      '      "school",\n' +
+      '      "social"\n' +
+      '    ],\n' +
+      '    "image": "./assets/photos/blue-jeans-green-tee.jpg",\n' +
+      '    "img": "./assets/photos/blue-jeans-green-tee.jpg",\n' +
+      '    "imageSource": "https://www.pinterest.com/pin/915497430526409091/",\n' +
+      '    "sourceUrl": "https://www.pinterest.com/pin/915497430526409091/",\n' +
+      '    "fullBodyReviewed": true,\n' +
+      '    "requiredSlots": [\n' +
+      '      {\n' +
+      '        "id": "top",\n' +
+      '        "acceptedItemIds": [\n' +
+      '          "tee-green"\n' +
+      '        ],\n' +
+      '        "substituteItemIds": []\n' +
+      '      },\n' +
+      '      {\n' +
+      '        "id": "bottom",\n' +
+      '        "acceptedItemIds": [\n' +
+      '          "jeans-blue"\n' +
+      '        ],\n' +
+      '        "substituteItemIds": [\n' +
+      '          "jeans-black"\n' +
+      '        ]\n' +
+      '      }\n' +
+      '    ],\n' +
+      '    "optionalItems": [],\n' +
+      '    "instructions": [\n' +
+      '      "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",\n' +
+      '      "Đi học: chỉ áp dụng vào ngày trường cho mặc tự do; ưu tiên quy định đồng phục của trường.",\n' +
+      '      "Giày và phụ kiện trong ảnh chỉ giúp hình dung tổng thể; không phải điều kiện lọc hoặc món bắt buộc trong ứng dụng."\n' +
+      '    ],\n' +
+      '    "editorialOrder": 2,\n' +
+      '    "tag": "Phối đồ cơ bản",\n' +
+      '    "color": [\n' +
+      '      "green",\n' +
+      '      "blue"\n' +
+      '    ],\n' +
+      '    "desc": "Outfit toàn thân được tuyển chọn từ Pinterest. Nhãn màu và loại đồ đã đối chiếu với ảnh; nguồn ảnh ở phần chi tiết.",\n' +
+      '    "items": [\n' +
+      '      "Áo thun xanh lá",\n' +
+      '      "Quần jeans xanh biển"\n' +
+      '    ]\n' +
+      '  },\n' +
+      '  {\n' +
+      '    "id": "photo-blue-jeans-white-shirt",\n' +
+      '    "title": "Sơ mi trắng và jeans xanh",\n' +
+      '    "name": "Sơ mi trắng và jeans xanh",\n' +
+      '    "occasions": [\n' +
+      '      "school",\n' +
+      '      "work",\n' +
+      '      "social"\n' +
+      '    ],\n' +
+      '    "image": "./assets/photos/blue-jeans-white-shirt.jpg",\n' +
+      '    "img": "./assets/photos/blue-jeans-white-shirt.jpg",\n' +
+      '    "imageSource": "https://www.pinterest.com/pin/1084241679075528265/",\n' +
+      '    "sourceUrl": "https://www.pinterest.com/pin/1084241679075528265/",\n' +
+      '    "fullBodyReviewed": true,\n' +
+      '    "requiredSlots": [\n' +
+      '      {\n' +
+      '        "id": "top",\n' +
+      '        "acceptedItemIds": [\n' +
+      '          "shirt-white"\n' +
+      '        ],\n' +
+      '        "substituteItemIds": []\n' +
+      '      },\n' +
+      '      {\n' +
+      '        "id": "bottom",\n' +
+      '        "acceptedItemIds": [\n' +
+      '          "jeans-blue"\n' +
+      '        ],\n' +
+      '        "substituteItemIds": [\n' +
+      '          "jeans-black"\n' +
+      '        ]\n' +
+      '      }\n' +
+      '    ],\n' +
+      '    "optionalItems": [],\n' +
+      '    "instructions": [\n' +
+      '      "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",\n' +
+      '      "Sơ vin gọn nếu muốn chỉn chu; có thể thả áo khi phù hợp với phom quần và hoàn cảnh.",\n' +
+      '      "Đi học: chỉ áp dụng vào ngày trường cho mặc tự do; ưu tiên quy định đồng phục của trường.",\n' +
+      '      "Đi làm: kiểm tra quy định công sở; áo thun, jeans hoặc sneaker chỉ phù hợp nơi cho ăn mặc thoải mái.",\n' +
+      '      "Giày và phụ kiện trong ảnh chỉ giúp hình dung tổng thể; không phải điều kiện lọc hoặc món bắt buộc trong ứng dụng."\n' +
+      '    ],\n' +
+      '    "editorialOrder": 3,\n' +
+      '    "tag": "Phối đồ cơ bản",\n' +
+      '    "color": [\n' +
+      '      "white",\n' +
+      '      "blue"\n' +
+      '    ],\n' +
+      '    "desc": "Outfit toàn thân được tuyển chọn từ Pinterest. Nhãn màu và loại đồ đã đối chiếu với ảnh; nguồn ảnh ở phần chi tiết.",\n' +
+      '    "items": [\n' +
+      '      "Áo sơ mi trắng",\n' +
+      '      "Quần jeans xanh biển"\n' +
+      '    ]\n' +
+      '  },\n' +
+      '  {\n' +
+      '    "id": "photo-beige-trousers-brown-jacket",\n' +
+      '    "title": "Áo khoác nâu và quần vải be",\n' +
+      '    "name": "Áo khoác nâu và quần vải be",\n' +
+      '    "occasions": [\n' +
+      '      "school",\n' +
+      '      "work",\n' +
+      '      "social"\n' +
+      '    ],\n' +
+      '    "image": "./assets/photos/beige-trousers-brown-jacket.jpg",\n' +
+      '    "img": "./assets/photos/beige-trousers-brown-jacket.jpg",\n' +
+      '    "imageSource": "https://www.pinterest.com/pin/1130122100274089024/",\n' +
+      '    "sourceUrl": "https://www.pinterest.com/pin/1130122100274089024/",\n' +
+      '    "fullBodyReviewed": true,\n' +
+      '    "requiredSlots": [\n' +
+      '      {\n' +
+      '        "id": "top",\n' +
+      '        "acceptedItemIds": [\n' +
+      '          "shirt-black"\n' +
+      '        ],\n' +
+      '        "substituteItemIds": []\n' +
+      '      },\n' +
+      '      {\n' +
+      '        "id": "bottom",\n' +
+      '        "acceptedItemIds": [\n' +
+      '          "trousers-beige"\n' +
+      '        ],\n' +
+      '        "substituteItemIds": []\n' +
+      '      },\n' +
+      '      {\n' +
+      '        "id": "outerwear",\n' +
+      '        "acceptedItemIds": [\n' +
+      '          "jacket-brown"\n' +
+      '        ],\n' +
+      '        "substituteItemIds": []\n' +
+      '      }\n' +
+      '    ],\n' +
+      '    "optionalItems": [],\n' +
+      '    "instructions": [\n' +
+      '      "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",\n' +
+      '      "Sơ vin gọn nếu muốn chỉn chu; có thể thả áo khi phù hợp với phom quần và hoàn cảnh.",\n' +
+      '      "Đi học: chỉ áp dụng vào ngày trường cho mặc tự do; ưu tiên quy định đồng phục của trường.",\n' +
+      '      "Đi làm: kiểm tra quy định công sở; áo thun, jeans hoặc sneaker chỉ phù hợp nơi cho ăn mặc thoải mái.",\n' +
+      '      "Giày và phụ kiện trong ảnh chỉ giúp hình dung tổng thể; không phải điều kiện lọc hoặc món bắt buộc trong ứng dụng."\n' +
+      '    ],\n' +
+      '    "editorialOrder": 4,\n' +
+      '    "tag": "Phối đồ cơ bản",\n' +
+      '    "color": [\n' +
+      '      "black",\n' +
+      '      "beige",\n' +
+      '      "brown"\n' +
+      '    ],\n' +
+      '    "desc": "Outfit toàn thân được tuyển chọn từ Pinterest. Nhãn màu và loại đồ đã đối chiếu với ảnh; nguồn ảnh ở phần chi tiết.",\n' +
+      '    "items": [\n' +
+      '      "Áo sơ mi đen",\n' +
+      '      "Quần vải be",\n' +
+      '      "Áo khoác nâu"\n' +
+      '    ]\n' +
+      '  },\n' +
+      '  {\n' +
+      '    "id": "photo-beige-trousers-vest",\n' +
+      '    "title": "Sơ mi trắng, gile be và quần be",\n' +
+      '    "name": "Sơ mi trắng, gile be và quần be",\n' +
+      '    "occasions": [\n' +
+      '      "school",\n' +
+      '      "work",\n' +
+      '      "presentation"\n' +
+      '    ],\n' +
+      '    "image": "./assets/photos/beige-trousers-vest.jpg",\n' +
+      '    "img": "./assets/photos/beige-trousers-vest.jpg",\n' +
+      '    "imageSource": "https://www.pinterest.com/pin/1089167491167358065/",\n' +
+      '    "sourceUrl": "https://www.pinterest.com/pin/1089167491167358065/",\n' +
+      '    "fullBodyReviewed": true,\n' +
+      '    "requiredSlots": [\n' +
+      '      {\n' +
+      '        "id": "top",\n' +
+      '        "acceptedItemIds": [\n' +
+      '          "shirt-white"\n' +
+      '        ],\n' +
+      '        "substituteItemIds": []\n' +
+      '      },\n' +
+      '      {\n' +
+      '        "id": "bottom",\n' +
+      '        "acceptedItemIds": [\n' +
+      '          "trousers-beige"\n' +
+      '        ],\n' +
+      '        "substituteItemIds": []\n' +
+      '      },\n' +
+      '      {\n' +
+      '        "id": "outerwear",\n' +
+      '        "acceptedItemIds": [\n' +
+      '          "vest-beige"\n' +
+      '        ],\n' +
+      '        "substituteItemIds": []\n' +
+      '      }\n' +
+      '    ],\n' +
+      '    "optionalItems": [],\n' +
+      '    "instructions": [\n' +
+      '      "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",\n' +
+      '      "Sơ vin gọn nếu muốn chỉn chu; có thể thả áo khi phù hợp với phom quần và hoàn cảnh.",\n' +
+      '      "Đi học: chỉ áp dụng vào ngày trường cho mặc tự do; ưu tiên quy định đồng phục của trường.",\n' +
+      '      "Đi làm: kiểm tra quy định công sở; áo thun, jeans hoặc sneaker chỉ phù hợp nơi cho ăn mặc thoải mái.",\n' +
+      '      "Thuyết trình hoặc phỏng vấn: ưu tiên trang phục phẳng, vừa vặn và phù hợp mức trang trọng của buổi gặp.",\n' +
+      '      "'... 10596 more characters
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: |-
+    [
+      {
+        "id": "photo-black-trousers",
+        "title": "Áo thun đen và quần vải đen",
+        "name": "Áo thun đen và quần vải đen",
+        "occasions": [
+          "school",
+          "work",
+          "social"
+        ],
+        "image": "./assets/photos/black-trousers.jpg",
+        "img": "./assets/photos/black-trousers.jpg",
+        "imageSource": "https://www.pinterest.com/pin/661325526579466558/",
+        "sourceUrl": "https://www.pinterest.com/pin/661325526579466558/",
+        "fullBodyReviewed": true,
+        "requiredSlots": [
+          {
+            "id": "top",
+            "acceptedItemIds": [
+              "tee-black"
+            ],
+            "substituteItemIds": []
+          },
+          {
+            "id": "bottom",
+            "acceptedItemIds": [
+              "trousers-black"
+            ],
+            "substituteItemIds": []
+          }
+        ],
+        "optionalItems": [],
+        "instructions": [
+          "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",
+          "Đi học: chỉ áp dụng vào ngày trường cho mặc tự do; ưu tiên quy định đồng phục của trường.",
+          "Đi làm: kiểm tra quy định công sở; áo thun, jeans hoặc sneaker chỉ phù hợp nơi cho ăn mặc thoải mái.",
+          "Giày và phụ kiện trong ảnh chỉ giúp hình dung tổng thể; không phải điều kiện lọc hoặc món bắt buộc trong ứng dụng."
+        ],
+        "editorialOrder": 0,
+        "tag": "Phối đồ cơ bản",
+        "color": [
+          "black"
+        ],
+        "desc": "Outfit toàn thân được tuyển chọn từ Pinterest. Nhãn màu và loại đồ đã đối chiếu với ảnh; nguồn ảnh ở phần chi tiết.",
+        "items": [
+          "Áo thun đen",
+          "Quần vải đen"
+        ]
+      },
+      {
+        "id": "photo-black-jeans-hoodie",
+        "title": "Hoodie đen và jeans đen",
+        "name": "Hoodie đen và jeans đen",
+        "occasions": [
+          "school",
+          "social"
+        ],
+        "image": "./assets/photos/black-jeans-hoodie.jpg",
+        "img": "./assets/photos/black-jeans-hoodie.jpg",
+        "imageSource": "https://www.pinterest.com/pin/1131036893952756050/",
+        "sourceUrl": "https://www.pinterest.com/pin/1131036893952756050/",
+        "fullBodyReviewed": true,
+        "requiredSlots": [
+          {
+            "id": "top",
+            "acceptedItemIds": [
+              "tee-white"
+            ],
+            "substituteItemIds": [
+              "tee-black"
+            ]
+          },
+          {
+            "id": "bottom",
+            "acceptedItemIds": [
+              "jeans-black"
+            ],
+            "substituteItemIds": []
+          },
+          {
+            "id": "outerwear",
+            "acceptedItemIds": [
+              "hoodie-black"
+            ],
+            "substituteItemIds": []
+          }
+        ],
+        "optionalItems": [],
+        "instructions": [
+          "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",
+          "Đi học: chỉ áp dụng vào ngày trường cho mặc tự do; ưu tiên quy định đồng phục của trường.",
+          "Giày và phụ kiện trong ảnh chỉ giúp hình dung tổng thể; không phải điều kiện lọc hoặc món bắt buộc trong ứng dụng."
+        ],
+        "editorialOrder": 1,
+        "tag": "Phối đồ cơ bản",
+        "color": [
+          "white",
+          "black"
+        ],
+        "desc": "Outfit toàn thân được tuyển chọn từ Pinterest. Nhãn màu và loại đồ đã đối chiếu với ảnh; nguồn ảnh ở phần chi tiết.",
+        "items": [
+          "Áo thun trắng",
+          "Quần jeans đen",
+          "Áo khoác hoodie đen"
+        ]
+      },
+      {
+        "id": "photo-blue-jeans-green-tee",
+        "title": "Áo thun xanh lá và jeans xanh",
+        "name": "Áo thun xanh lá và jeans xanh",
+        "occasions": [
+          "school",
+          "social"
+        ],
+        "image": "./assets/photos/blue-jeans-green-tee.jpg",
+        "img": "./assets/photos/blue-jeans-green-tee.jpg",
+        "imageSource": "https://www.pinterest.com/pin/915497430526409091/",
+        "sourceUrl": "https://www.pinterest.com/pin/915497430526409091/",
+        "fullBodyReviewed": true,
+        "requiredSlots": [
+          {
+            "id": "top",
+            "acceptedItemIds": [
+              "tee-green"
+            ],
+            "substituteItemIds": []
+          },
+          {
+            "id": "bottom",
+            "acceptedItemIds": [
+              "jeans-blue"
+            ],
+            "substituteItemIds": [
+              "jeans-black"
+            ]
+          }
+        ],
+        "optionalItems": [],
+        "instructions": [
+          "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",
+          "Đi học: chỉ áp dụng vào ngày trường cho mặc tự do; ưu tiên quy định đồng phục của trường.",
+          "Giày và phụ kiện trong ảnh chỉ giúp hình dung tổng thể; không phải điều kiện lọc hoặc món bắt buộc trong ứng dụng."
+        ],
+        "editorialOrder": 2,
+        "tag": "Phối đồ cơ bản",
+        "color": [
+          "green",
+          "blue"
+        ],
+        "desc": "Outfit toàn thân được tuyển chọn từ Pinterest. Nhãn màu và loại đồ đã đối chiếu với ảnh; nguồn ảnh ở phần chi tiết.",
+        "items": [
+          "Áo thun xanh lá",
+          "Quần jeans xanh biển"
+        ]
+      },
+      {
+        "id": "photo-blue-jeans-white-shirt",
+        "title": "Sơ mi trắng và jeans xanh",
+        "name": "Sơ mi trắng và jeans xanh",
+        "occasions": [
+          "school",
+          "work",
+          "social"
+        ],
+        "image": "./assets/photos/blue-jeans-white-shirt.jpg",
+        "img": "./assets/photos/blue-jeans-white-shirt.jpg",
+        "imageSource": "https://www.pinterest.com/pin/1084241679075528265/",
+        "sourceUrl": "https://www.pinterest.com/pin/1084241679075528265/",
+        "fullBodyReviewed": true,
+        "requiredSlots": [
+          {
+            "id": "top",
+            "acceptedItemIds": [
+              "shirt-white"
+            ],
+            "substituteItemIds": []
+          },
+          {
+            "id": "bottom",
+            "acceptedItemIds": [
+              "jeans-blue"
+            ],
+            "substituteItemIds": [
+              "jeans-black"
+            ]
+          }
+        ],
+        "optionalItems": [],
+        "instructions": [
+          "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",
+          "Sơ vin gọn nếu muốn chỉn chu; có thể thả áo khi phù hợp với phom quần và hoàn cảnh.",
+          "Đi học: chỉ áp dụng vào ngày trường cho mặc tự do; ưu tiên quy định đồng phục của trường.",
+          "Đi làm: kiểm tra quy định công sở; áo thun, jeans hoặc sneaker chỉ phù hợp nơi cho ăn mặc thoải mái.",
+          "Giày và phụ kiện trong ảnh chỉ giúp hình dung tổng thể; không phải điều kiện lọc hoặc món bắt buộc trong ứng dụng."
+        ],
+        "editorialOrder": 3,
+        "tag": "Phối đồ cơ bản",
+        "color": [
+          "white",
+          "blue"
+        ],
+        "desc": "Outfit toàn thân được tuyển chọn từ Pinterest. Nhãn màu và loại đồ đã đối chiếu với ảnh; nguồn ảnh ở phần chi tiết.",
+        "items": [
+          "Áo sơ mi trắng",
+          "Quần jeans xanh biển"
+        ]
+      },
+      {
+        "id": "photo-beige-trousers-brown-jacket",
+        "title": "Áo khoác nâu và quần vải be",
+        "name": "Áo khoác nâu và quần vải be",
+        "occasions": [
+          "school",
+          "work",
+          "social"
+        ],
+        "image": "./assets/photos/beige-trousers-brown-jacket.jpg",
+        "img": "./assets/photos/beige-trousers-brown-jacket.jpg",
+        "imageSource": "https://www.pinterest.com/pin/1130122100274089024/",
+        "sourceUrl": "https://www.pinterest.com/pin/1130122100274089024/",
+        "fullBodyReviewed": true,
+        "requiredSlots": [
+          {
+            "id": "top",
+            "acceptedItemIds": [
+              "shirt-black"
+            ],
+            "substituteItemIds": []
+          },
+          {
+            "id": "bottom",
+            "acceptedItemIds": [
+              "trousers-beige"
+            ],
+            "substituteItemIds": []
+          },
+          {
+            "id": "outerwear",
+            "acceptedItemIds": [
+              "jacket-brown"
+            ],
+            "substituteItemIds": []
+          }
+        ],
+        "optionalItems": [],
+        "instructions": [
+          "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",
+          "Sơ vin gọn nếu muốn chỉn chu; có thể thả áo khi phù hợp với phom quần và hoàn cảnh.",
+          "Đi học: chỉ áp dụng vào ngày trường cho mặc tự do; ưu tiên quy định đồng phục của trường.",
+          "Đi làm: kiểm tra quy định công sở; áo thun, jeans hoặc sneaker chỉ phù hợp nơi cho ăn mặc thoải mái.",
+          "Giày và phụ kiện trong ảnh chỉ giúp hình dung tổng thể; không phải điều kiện lọc hoặc món bắt buộc trong ứng dụng."
+        ],
+        "editorialOrder": 4,
+        "tag": "Phối đồ cơ bản",
+        "color": [
+          "black",
+          "beige",
+          "brown"
+        ],
+        "desc": "Outfit toàn thân được tuyển chọn từ Pinterest. Nhãn màu và loại đồ đã đối chiếu với ảnh; nguồn ảnh ở phần chi tiết.",
+        "items": [
+          "Áo sơ mi đen",
+          "Quần vải be",
+          "Áo khoác nâu"
+        ]
+      },
+      {
+        "id": "photo-beige-trousers-vest",
+        "title": "Sơ mi trắng, gile be và quần be",
+        "name": "Sơ mi trắng, gile be và quần be",
+        "occasions": [
+          "school",
+          "work",
+          "presentation"
+        ],
+        "image": "./assets/photos/beige-trousers-vest.jpg",
+        "img": "./assets/photos/beige-trousers-vest.jpg",
+        "imageSource": "https://www.pinterest.com/pin/1089167491167358065/",
+        "sourceUrl": "https://www.pinterest.com/pin/1089167491167358065/",
+        "fullBodyReviewed": true,
+        "requiredSlots": [
+          {
+            "id": "top",
+            "acceptedItemIds": [
+              "shirt-white"
+            ],
+            "substituteItemIds": []
+          },
+          {
+            "id": "bottom",
+            "acceptedItemIds": [
+              "trousers-beige"
+            ],
+            "substituteItemIds": []
+          },
+          {
+            "id": "outerwear",
+            "acceptedItemIds": [
+              "vest-beige"
+            ],
+            "substituteItemIds": []
+          }
+        ],
+        "optionalItems": [],
+        "instructions": [
+          "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",
+          "Sơ vin gọn nếu muốn chỉn chu; có thể thả áo khi phù hợp với phom quần và hoàn cảnh.",
+          "Đi học: chỉ áp dụng vào ngày trường cho mặc tự do; ưu tiên quy định đồng phục của trường.",
+          "Đi làm: kiểm tra quy định công sở; áo thun, jeans hoặc sneaker chỉ phù hợp nơi cho ăn mặc thoải mái.",
+          "Thuyết trình hoặc phỏng vấn: ưu tiên trang phục phẳng, vừa vặn và phù hợp mức trang trọng của buổi gặp.",
+          "Giày và phụ kiện trong ảnh chỉ giúp hình dung tổng thể; không phải điều kiện lọc hoặc món bắt buộc trong ứng dụng."
+        ],
+        "editorialOrder": 5,
+        "tag": "Phối đồ cơ bản",
+        "color": [
+          "white",
+          "beige"
+        ],
+        "desc": "Outfit toàn thân được tuyển chọn từ Pinterest. Nhãn màu và loại đồ đã đối chiếu với ảnh; nguồn ảnh ở phần chi tiết.",
+        "items": [
+          "Áo sơ mi trắng",
+          "Quần vải be",
+          "Áo gile be"
+        ]
+      },
+      {
+        "id": "photo-gray-trousers-black-tee",
+        "title": "Áo thun đen và quần vải xám",
+        "name": "Áo thun đen và quần vải xám",
+        "occasions": [
+          "school",
+          "work",
+          "social"
+        ],
+        "image": "./assets/photos/gray-trousers-black-tee.jpg",
+        "img": "./assets/photos/gray-trousers-black-tee.jpg",
+        "imageSource": "https://www.pinterest.com/pin/706642997874745107/",
+        "sourceUrl": "https://www.pinterest.com/pin/706642997874745107/",
+        "fullBodyReviewed": true,
+        "requiredSlots": [
+          {
+            "id": "top",
+            "acceptedItemIds": [
+              "tee-black"
+            ],
+            "substituteItemIds": []
+          },
+          {
+            "id": "bottom",
+            "acceptedItemIds": [
+              "trousers-gray"
+            ],
+            "substituteItemIds": []
+          }
+        ],
+        "optionalItems": [],
+        "instructions": [
+          "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",
+          "Đi học: chỉ áp dụng vào ngày trường cho mặc tự do; ưu tiên quy định đồng phục của trường.",
+          "Đi làm: kiểm tra quy định công sở; áo thun, jeans hoặc sneaker chỉ phù hợp nơi cho ăn mặc thoải mái.",
+          "Giày và phụ kiện trong ảnh chỉ giúp hình dung tổng thể; không phải điều kiện lọc hoặc món bắt buộc trong ứng dụng."
+        ],
+        "editorialOrder": 6,
+        "tag": "Phối đồ cơ bản",
+        "color": [
+          "black",
+          "gray"
+        ],
+        "desc": "Outfit toàn thân được tuyển chọn từ Pinterest. Nhãn màu và loại đồ đã đối chiếu với ảnh; nguồn ảnh ở phần chi tiết.",
+        "items": [
+          "Áo thun đen",
+          "Quần vải xám"
+        ]
+      },
+      {
+        "id": "photo-gray-trousers-blazer",
+        "title": "Sơ mi khoác xám và quần vải xám",
+        "name": "Sơ mi khoác xám và quần vải xám",
+        "occasions": [
+          "work",
+          "presentation",
+          "social"
+        ],
+        "image": "./assets/photos/gray-trousers-blazer.jpg",
+        "img": "./assets/photos/gray-trousers-blazer.jpg",
+        "imageSource": "https://www.pinterest.com/pin/1125055550701020154/",
+        "sourceUrl": "https://www.pinterest.com/pin/1125055550701020154/",
+        "fullBodyReviewed": true,
+        "requiredSlots": [
+          {
+            "id": "top",
+            "acceptedItemIds": [
+              "inner-white"
+            ],
+            "substituteItemIds": []
+          },
+          {
+            "id": "bottom",
+            "acceptedItemIds": [
+              "trousers-gray"
+            ],
+            "substituteItemIds": []
+          },
+          {
+            "id": "outerwear",
+            "acceptedItemIds": [
+              "overshirt-gray"
+            ],
+            "substituteItemIds": []
+          }
+        ],
+        "optionalItems": [],
+        "instructions": [
+          "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",
+          "Đi làm: kiểm tra quy định công sở; áo thun, jeans hoặc sneaker chỉ phù hợp nơi cho ăn mặc thoải mái.",
+          "Thuyết trình hoặc phỏng vấn: ưu tiên trang phục phẳng, vừa vặn và phù hợp mức trang trọng của buổi gặp.",
+          "Giày và phụ kiện trong ảnh chỉ giúp hình dung tổng thể; không phải điều kiện lọc hoặc món bắt buộc trong ứng dụng."
+        ],
+        "editorialOrder": 7,
+        "tag": "Phối đồ cơ bản",
+        "color": [
+          "white",
+          "gray"
+        ],
+        "desc": "Outfit toàn thân được tuyển chọn từ Pinterest. Nhãn màu và loại đồ đã đối chiếu với ảnh; nguồn ảnh ở phần chi tiết.",
+        "items": [
+          "Áo mặc trong trắng",
+          "Quần vải xám",
+          "Áo sơ mi khoác xám"
+        ]
+      },
+      {
+        "id": "photo-white-tee-blue-jeans",
+        "title": "Áo thun trắng và jeans xanh",
+        "name": "Áo thun trắng và jeans xanh",
+        "occasions": [
+          "school",
+          "social"
+        ],
+        "image": "./assets/photos/white-tee-blue-jeans.jpg",
+        "img": "./assets/photos/white-tee-blue-jeans.jpg",
+        "imageSource": "https://www.pinterest.com/pin/1135118281119740169/",
+        "sourceUrl": "https://www.pinterest.com/pin/1135118281119740169/",
+        "fullBodyReviewed": true,
+        "requiredSlots": [
+          {
+            "id": "top",
+            "acceptedItemIds": [
+              "tee-white"
+            ],
+            "substituteItemIds": [
+              "tee-black"
+            ]
+          },
+          {
+            "id": "bottom",
+            "acceptedItemIds": [
+              "jeans-blue"
+            ],
+            "substituteItemIds": [
+              "jeans-black"
+            ]
+          }
+        ],
+        "optionalItems": [],
+        "instructions": [
+          "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",
+          "Đi học: chỉ áp dụng vào ngày trường cho mặc tự do; ưu tiên quy định đồng phục của trường.",
+          "Giày và phụ kiện trong ảnh chỉ giúp hình dung tổng thể; không phải điều kiện lọc hoặc món bắt buộc trong ứng dụng."
+        ],
+        "editorialOrder": 8,
+        "tag": "Phối đồ cơ bản",
+        "color": [
+          "white",
+          "blue"
+        ],
+        "desc": "Outfit toàn thân được tuyển chọn từ Pinterest. Nhãn màu và loại đồ đã đối chiếu với ảnh; nguồn ảnh ở phần chi tiết.",
+        "items": [
+          "Áo thun trắng",
+          "Quần jeans xanh biển"
+        ]
+      },
+      {
+        "id": "photo-white-shirt-black-trousers",
+        "title": "Sơ mi trắng và quần vải đen",
+        "name": "Sơ mi trắng và quần vải đen",
+        "occasions": [
+          "school",
+          "work",
+          "presentation"
+        ],
+        "image": "./assets/photos/white-shirt-black-trousers.jpg",
+        "img": "./assets/photos/white-shirt-black-trousers.jpg",
+        "imageSource": "https://www.pinterest.com/pin/359513982770774871/",
+        "sourceUrl": "https://www.pinterest.com/pin/359513982770774871/",
+        "fullBodyReviewed": true,
+        "requiredSlots": [
+          {
+            "id": "top",
+            "acceptedItemIds": [
+              "shirt-white"
+            ],
+            "substituteItemIds": []
+          },
+          {
+            "id": "bottom",
+            "acceptedItemIds": [
+              "trousers-black"
+            ],
+            "substituteItemIds": []
+          }
+        ],
+        "optionalItems": [],
+        "instructions": [
+          "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",
+          "Sơ vin gọn nếu muốn chỉn chu; có thể thả áo khi phù hợp với phom quần và hoàn cảnh.",
+          "Đi học: chỉ áp dụng vào ngày trường cho mặc tự do; ưu tiên quy định đồng phục của trường.",
+          "Đi làm: kiểm tra quy định công sở; áo thun, jeans hoặc sneaker chỉ phù hợp nơi cho ăn mặc thoải mái.",
+          "Thuyết trình hoặc phỏng vấn: ưu tiên trang phục phẳng, vừa vặn và phù hợp mức trang trọng của buổi gặp.",
+          "Giày và phụ kiện trong ảnh chỉ giúp hình dung tổng thể; không phải điều kiện lọc hoặc món bắt buộc trong ứng dụng."
+        ],
+        "editorialOrder": 9,
+        "tag": "Phối đồ cơ bản",
+        "color": [
+          "white",
+          "black"
+        ],
+        "desc": "Outfit toàn thân được tuyển chọn từ Pinterest. Nhãn màu và loại đồ đã đối chiếu với ảnh; nguồn ảnh ở phần chi tiết.",
+        "items": [
+          "Áo sơ mi trắng",
+          "Quần vải đen"
+        ]
+      },
+      {
+        "id": "photo-white-hoodie-blue-jeans",
+        "title": "Hoodie trắng và jeans xanh",
+        "name": "Hoodie trắng và jeans xanh",
+        "occasions": [
+          "school",
+          "social"
+        ],
+        "image": "./assets/photos/white-hoodie-blue-jeans.jpg",
+        "img": "./assets/photos/white-hoodie-blue-jeans.jpg",
+        "imageSource": "https://www.pinterest.com/pin/4593812441569827904/",
+        "sourceUrl": "https://www.pinterest.com/pin/4593812441569827904/",
+        "fullBodyReviewed": true,
+        "requiredSlots": [
+          {
+            "id": "outerwear",
+            "acceptedItemIds": [
+              "hoodie-white"
+            ],
+            "substituteItemIds": []
+          },
+          {
+            "id": "bottom",
+            "acceptedItemIds": [
+              "jeans-blue"
+            ],
+            "substituteItemIds": [
+              "jeans-black"
+            ]
+          }
+        ],
+        "optionalItems": [],
+        "instructions": [
+          "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",
+          "Đi học: chỉ áp dụng vào ngày trường cho mặc tự do; ưu tiên quy định đồng phục của trường.",
+          "Giày và phụ kiện trong ảnh chỉ giúp hình dung tổng thể; không phải điều kiện lọc hoặc món bắt buộc trong ứng dụng."
+        ],
+        "editorialOrder": 10,
+        "tag": "Phối đồ cơ bản",
+        "color": [
+          "white",
+          "blue"
+        ],
+        "desc": "Outfit toàn thân được tuyển chọn từ Pinterest. Nhãn màu và loại đồ đã đối chiếu với ảnh; nguồn ảnh ở phần chi tiết.",
+        "items": [
+          "Áo hoodie trắng",
+          "Quần jeans xanh biển"
+        ]
+      },
+      {
+        "id": "photo-blue-denim-jacket",
+        "title": "Áo khoác jeans xanh cùng áo thun trắng",
+        "name": "Áo khoác jeans xanh cùng áo thun trắng",
+        "occasions": [
+          "school",
+          "social"
+        ],
+        "image": "./assets/photos/blue-denim-jacket.jpg",
+        "img": "./assets/photos/blue-denim-jacket.jpg",
+        "imageSource": "https://www.pinterest.com/pin/1084171310331580352/",
+        "sourceUrl": "https://www.pinterest.com/pin/1084171310331580352/",
+        "fullBodyReviewed": true,
+        "requiredSlots": [
+          {
+            "id": "top",
+            "acceptedItemIds": [
+              "tee-white"
+            ],
+            "substituteItemIds": [
+              "tee-black"
+            ]
+          },
+          {
+            "id": "bottom",
+            "acceptedItemIds": [
+              "jeans-blue"
+            ],
+            "substituteItemIds": [
+              "jeans-black"
+            ]
+          },
+          {
+            "id": "outerwear",
+            "acceptedItemIds": [
+              "denim-jacket-blue"
+            ],
+            "substituteItemIds": []
+          }
+        ],
+        "optionalItems": [],
+        "instructions": [
+          "Ảnh cho thấy toàn bộ outfit. Đối chiếu loại và màu từng món với tủ đồ; không cần mua đúng sản phẩm hoặc thương hiệu trong ảnh.",
+          "Đi học: chỉ áp dụng vào ngày trường cho mặc tự do; ưu tiên quy định đồng phục của trường.",
+          "Giày và phụ kiện trong ảnh chỉ giúp hình dung tổng thể; không phải điều kiện lọc hoặc món bắt buộc trong ứng dụng."
+        ],
+        "editorialOrder": 11,
+        "tag": "Phối đồ cơ bản",
+        "color": [
+          "white",
+          "blue"
+        ],
+        "desc": "Outfit toàn thân được tuyển chọn từ Pinterest. Nhãn màu và loại đồ đã đối chiếu với ảnh; nguồn ảnh ở phần chi tiết.",
+        "items": [
+          "Áo thun trắng",
+          "Quần jeans xanh biển",
+          "Áo khoác jeans xanh"
+        ]
+      }
+    ]
+
+  operator: 'doesNotMatch'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\photo-library.test.cjs:15:159)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: home colors include every visible garment color
+ok 4 - home colors include every visible garment color
+  ---
+  duration_ms: 7.494
+  type: 'test'
+  ...
+# Subtest: every photo modal preserves the whole image
+ok 5 - every photo modal preserves the whole image
+  ---
+  duration_ms: 0.7727
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 2
+# fail 3
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 554.4722

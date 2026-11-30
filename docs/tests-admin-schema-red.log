@@ -1,0 +1,247 @@
+TAP version 13
+# Subtest: review requires an editorial audience and at least one known style
+not ok 1 - review requires an editorial audience and at least one known style
+  ---
+  duration_ms: 1.7641
+  type: 'test'
+  location: 'C:\\Users\\LENOVO\\.codex\\.chatgpt-projects\\g-p-69ef37583ddc8191b82e124bf0f55e7f\\outfit-styling-upgrade\\tests\\admin-core.test.cjs:9:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception: {}'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\admin-core.test.cjs:11:12)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: every live catalog garment can be reviewed and suggested with its canonical labels
+not ok 2 - every live catalog garment can be reviewed and suggested with its canonical labels
+  ---
+  duration_ms: 3.972
+  type: 'test'
+  location: 'C:\\Users\\LENOVO\\.codex\\.chatgpt-projects\\g-p-69ef37583ddc8191b82e124bf0f55e7f\\outfit-styling-upgrade\\tests\\admin-core.test.cjs:20:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    pants-black
+    + actual - expected
+
+    + [
+    +   'Nhóm hoặc loại trang phục không hợp lệ.'
+    + ]
+    - []
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+    0: 'Nhóm hoặc loại trang phục không hợp lệ.'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\admin-core.test.cjs:25:12)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: library photo resolves a safe same-origin photo and preserves source
+ok 3 - library photo resolves a safe same-origin photo and preserves source
+  ---
+  duration_ms: 0.9053
+  type: 'test'
+  ...
+# Subtest: library photo rejects arbitrary URLs, traversal and unsafe sources
+ok 4 - library photo rejects arbitrary URLs, traversal and unsafe sources
+  ---
+  duration_ms: 0.4978
+  type: 'test'
+  ...
+# Subtest: candidate generation follows pants, tops, outerwear and excludes unrelated groups
+ok 5 - candidate generation follows pants, tops, outerwear and excludes unrelated groups
+  ---
+  duration_ms: 1.1852
+  type: 'test'
+  ...
+# Subtest: maps only finite known model results in selected group and ranks top candidates
+ok 6 - maps only finite known model results in selected group and ranks top candidates
+  ---
+  duration_ms: 0.8575
+  type: 'test'
+  ...
+# Subtest: a beige vest can be suggested and reviewed only in outerwear
+not ok 7 - a beige vest can be suggested and reviewed only in outerwear
+  ---
+  duration_ms: 1.9815
+  type: 'test'
+  location: 'C:\\Users\\LENOVO\\.codex\\.chatgpt-projects\\g-p-69ef37583ddc8191b82e124bf0f55e7f\\outfit-styling-upgrade\\tests\\admin-core.test.cjs:63:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+
+      {
+        records: [
+          {
+            approved: true,
+    -       audience: 'women',
+            category: 'outerwear',
+            color: 'beige',
+            fullBodyConfirmed: true,
+            id: 'photo-001',
+            image: 'outfit.jpg',
+            name: 'Áo gile be',
+    -       styleIds: [
+    -         'work'
+    -       ],
+            type: 'vest'
+          }
+        ],
+        version: 1
+      }
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    version: 1
+    records:
+      0:
+        id: 'photo-001'
+        audience: 'women'
+        styleIds:
+          0: 'work'
+        category: 'outerwear'
+        type: 'vest'
+        color: 'beige'
+        name: 'Áo gile be'
+        approved: true
+        fullBodyConfirmed: true
+        image: 'outfit.jpg'
+  actual:
+    version: 1
+    records:
+      0:
+        id: 'photo-001'
+        category: 'outerwear'
+        type: 'vest'
+        color: 'beige'
+        name: 'Áo gile be'
+        approved: true
+        fullBodyConfirmed: true
+        image: 'outfit.jpg'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\admin-core.test.cjs:69:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: source accepts HTTPS Pinterest pin URLs and rejects unsafe or misleading URLs
+ok 8 - source accepts HTTPS Pinterest pin URLs and rejects unsafe or misleading URLs
+  ---
+  duration_ms: 0.9674
+  type: 'test'
+  ...
+# Subtest: export requires explicit approval, full-body/source confirmation and known labels
+ok 9 - export requires explicit approval, full-body/source confirmation and known labels
+  ---
+  duration_ms: 0.8896
+  type: 'test'
+  ...
+# Subtest: export emits reviewed version 1 data and strips session URLs or extra fields
+not ok 10 - export emits reviewed version 1 data and strips session URLs or extra fields
+  ---
+  duration_ms: 1.1482
+  type: 'test'
+  location: 'C:\\Users\\LENOVO\\.codex\\.chatgpt-projects\\g-p-69ef37583ddc8191b82e124bf0f55e7f\\outfit-styling-upgrade\\tests\\admin-core.test.cjs:93:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+
+      {
+        records: [
+          {
+            approved: true,
+    -       audience: 'women',
+            category: 'pants',
+            color: 'blue',
+            fullBodyConfirmed: true,
+            id: 'photo-001',
+            image: 'outfit.jpg',
+            name: 'Quần jeans xanh',
+    -       styleIds: [
+    -         'work'
+    -       ],
+            type: 'jeans'
+          }
+        ],
+        version: 1
+      }
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    version: 1
+    records:
+      0:
+        id: 'photo-001'
+        audience: 'women'
+        styleIds:
+          0: 'work'
+        category: 'pants'
+        type: 'jeans'
+        color: 'blue'
+        name: 'Quần jeans xanh'
+        approved: true
+        fullBodyConfirmed: true
+        image: 'outfit.jpg'
+  actual:
+    version: 1
+    records:
+      0:
+        id: 'photo-001'
+        category: 'pants'
+        type: 'jeans'
+        color: 'blue'
+        name: 'Quần jeans xanh'
+        approved: true
+        fullBodyConfirmed: true
+        image: 'outfit.jpg'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\admin-core.test.cjs:95:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: local upload accepts supported image MIME up to 12 MiB and rejects unsafe inputs
+ok 11 - local upload accepts supported image MIME up to 12 MiB and rejects unsafe inputs
+  ---
+  duration_ms: 0.521
+  type: 'test'
+  ...
+# Subtest: reviewed import works without an image source link
+ok 12 - reviewed import works without an image source link
+  ---
+  duration_ms: 0.3182
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 8
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 520.6713

@@ -9,3 +9,5 @@ test('wrong occasion, no selection and unrelated items do not claim ready',()=>{
 test('exact matches take priority and ties use stable editorial order',()=>{const match=load();const another={...t,id:'two',editorialOrder:2};assert.deepEqual(match([another,t],['shirt','pants','sneaker'],'work').ready.map(x=>x.templateId),['one','two']);});
 test('one-piece dress needs only dress and shoes, no trousers',()=>{const dress={...t,id:'dress',requiredSlots:[{id:'dress',acceptedItemIds:['dress'],substituteItemIds:[]},t.requiredSlots[2]]};assert.equal(load()([dress],['dress','sneaker'],'work').ready.length,1);});
 test('unknown occasions and malformed selections fail closed',()=>{assert.equal(load()([t],null,'work').ready.length,0);assert.equal(load()([t],['shirt'],'unknown').incomplete.length,0);});
+
+test('street style matches an actual complete outfit',()=>{const rows=require('../assets/data/outfit-templates.json');const row=rows.find(t=>t.id==='men-04');const ids=row.requiredSlots.flatMap(s=>s.acceptedItemIds);assert.equal(load()([row],ids,'street').ready[0]?.templateId,row.id);});

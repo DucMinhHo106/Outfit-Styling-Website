@@ -45,3 +45,5 @@
 .admin-review-list a {color:var(--color-orange);text-decoration:underline;font-size:.8rem;}
 @media(max-width:780px) {.admin-grid {grid-template-columns:1fr;}.admin-main {padding:30px 16px 40px;}.admin-header {padding:16px;}.admin-panel {padding:20px;}.admin-preview {height:440px;}.admin-review-list li {align-items:flex-start;}}
 @media(prefers-reduced-motion:reduce) {.admin-page {scroll-behavior:auto;}}
+
+.admin-style-fields{border:1px solid var(--color-border);border-radius:12px;padding:14px;margin:16px 0}.admin-style-fields legend{padding:0 6px}.admin-style-fields .admin-check{margin:8px 0}

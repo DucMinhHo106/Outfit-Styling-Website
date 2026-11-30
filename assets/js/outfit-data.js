@@ -1,6 +1,6 @@
 (function(root){
     'use strict';
-    const occasions=['school','work','presentation','social'];
+    const occasions=['school','work','presentation','social','street'];
     function validateTemplates(templates,catalog){
         const errors=[];
         if(!Array.isArray(templates)||!Array.isArray(catalog))return ['Thư viện phải là danh sách.'];

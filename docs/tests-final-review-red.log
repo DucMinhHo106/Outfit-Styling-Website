@@ -1,0 +1,192 @@
+TAP version 13
+# Subtest: all essentials exact means ready; optional items not required
+ok 1 - all essentials exact means ready; optional items not required
+  ---
+  duration_ms: 4.3603
+  type: 'test'
+  ...
+# Subtest: one selected item still suggests but labels two missing slots
+ok 2 - one selected item still suggests but labels two missing slots
+  ---
+  duration_ms: 1.3872
+  type: 'test'
+  ...
+# Subtest: only editorial alternatives qualify, with explicit substitutions
+ok 3 - only editorial alternatives qualify, with explicit substitutions
+  ---
+  duration_ms: 0.7358
+  type: 'test'
+  ...
+# Subtest: several items in one group do not all need to be worn
+ok 4 - several items in one group do not all need to be worn
+  ---
+  duration_ms: 1.4877
+  type: 'test'
+  ...
+# Subtest: wrong occasion, no selection and unrelated items do not claim ready
+ok 5 - wrong occasion, no selection and unrelated items do not claim ready
+  ---
+  duration_ms: 3.8263
+  type: 'test'
+  ...
+# Subtest: exact matches take priority and ties use stable editorial order
+ok 6 - exact matches take priority and ties use stable editorial order
+  ---
+  duration_ms: 0.8032
+  type: 'test'
+  ...
+# Subtest: one-piece dress needs only dress and shoes, no trousers
+ok 7 - one-piece dress needs only dress and shoes, no trousers
+  ---
+  duration_ms: 0.7435
+  type: 'test'
+  ...
+# Subtest: unknown occasions and malformed selections fail closed
+ok 8 - unknown occasions and malformed selections fail closed
+  ---
+  duration_ms: 1.2173
+  type: 'test'
+  ...
+# Subtest: street style matches an actual complete outfit
+not ok 9 - street style matches an actual complete outfit
+  ---
+  duration_ms: 4.7052
+  type: 'test'
+  location: 'C:\\Users\\LENOVO\\.codex\\.chatgpt-projects\\g-p-69ef37583ddc8191b82e124bf0f55e7f\\outfit-styling-upgrade\\tests\\outfit-matcher.test.cjs:13:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+
+    + undefined
+    - 'men-04'
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'men-04'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\outfit-matcher.test.cjs:13:224)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: toggle a single item and change occasion without losing it
+ok 10 - toggle a single item and change occasion without losing it
+  ---
+  duration_ms: 3.7434
+  type: 'test'
+  ...
+# Subtest: clear selection preserves occasion and never mutates input
+ok 11 - clear selection preserves occasion and never mutates input
+  ---
+  duration_ms: 0.4723
+  type: 'test'
+  ...
+# Subtest: audience and street style survive selection changes
+ok 12 - audience and street style survive selection changes
+  ---
+  duration_ms: 0.4468
+  type: 'test'
+  ...
+# Subtest: old trousers IDs migrate to equivalent current garments and deduplicate
+not ok 13 - old trousers IDs migrate to equivalent current garments and deduplicate
+  ---
+  duration_ms: 1.2826
+  type: 'test'
+  location: 'C:\\Users\\LENOVO\\.codex\\.chatgpt-projects\\g-p-69ef37583ddc8191b82e124bf0f55e7f\\outfit-styling-upgrade\\tests\\outfit-picker.test.cjs:8:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+
+    + 'undefined'
+    - 'function'
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'function'
+  actual: 'undefined'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\outfit-picker.test.cjs:8:143)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: library contains thirty different full-body outfits per audience
+ok 14 - library contains thirty different full-body outfits per audience
+  ---
+  duration_ms: 53.3171
+  type: 'test'
+  ...
+# Subtest: layered outfits require an inner top as well as outerwear
+ok 15 - layered outfits require an inner top as well as outerwear
+  ---
+  duration_ms: 0.3359
+  type: 'test'
+  ...
+# Subtest: public libraries contain no image source URLs
+ok 16 - public libraries contain no image source URLs
+  ---
+  duration_ms: 1.7366
+  type: 'test'
+  ...
+# Subtest: home colors include every visible garment color
+ok 17 - home colors include every visible garment color
+  ---
+  duration_ms: 5.0303
+  type: 'test'
+  ...
+# Subtest: every photo modal preserves the whole image
+ok 18 - every photo modal preserves the whole image
+  ---
+  duration_ms: 0.6637
+  type: 'test'
+  ...
+# Subtest: reviewed women layers match the visible white top and closed blazer
+ok 19 - reviewed women layers match the visible white top and closed blazer
+  ---
+  duration_ms: 0.7242
+  type: 'test'
+  ...
+# Subtest: style slider image and its modal describe the same outfit
+ok 20 - style slider image and its modal describe the same outfit
+  ---
+  duration_ms: 1.2933
+  type: 'test'
+  ...
+# Subtest: shared wardrobe items have a representative image for each available audience
+not ok 21 - shared wardrobe items have a representative image for each available audience
+  ---
+  duration_ms: 0.2669
+  type: 'test'
+  location: 'C:\\Users\\LENOVO\\.codex\\.chatgpt-projects\\g-p-69ef37583ddc8191b82e124bf0f55e7f\\outfit-styling-upgrade\\tests\\photo-library.test.cjs:26:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'men')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\photo-library.test.cjs:26:239)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..21
+# tests 21
+# suites 0
+# pass 18
+# fail 3
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1248.5253

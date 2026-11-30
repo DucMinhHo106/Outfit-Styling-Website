@@ -3,7 +3,7 @@
     function matchTemplates(templates,selectedItemIds,occasion){
         const result={ready:[],alternatives:[],incomplete:[]};
         const selected=new Set(Array.isArray(selectedItemIds)?selectedItemIds:[]);
-        if(!selected.size||!['school','work','presentation','social'].includes(occasion))return result;
+        if(!selected.size||!['school','work','presentation','social','street'].includes(occasion))return result;
         for(const template of templates){
             if(!template.occasions.includes(occasion))continue;
             const entry={templateId:template.id,matchedSlotIds:[],substitutions:[],missingSlotIds:[]};

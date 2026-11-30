@@ -22,3 +22,11 @@ Bản nâng cấp đang chạy local phục vụ duyệt. Bản công khai GitHu
 ## Sau review độc lập
 
 Đã sửa 5 điểm Important, bổ sung hồi quy RED→GREEN; bộ test đạt 31/31. Chi tiết tại final-review.md. Đã thử sandbox chặn cả localStorage và sessionStorage: lưu và xem bộ trong dialog cùng trang hoạt động, có thông báo dữ liệu chỉ giữ trên trang hiện tại. Đã thử server giả lập lỗi 503 lần đầu: thông báo tải lỗi và nút thử lại khôi phục thư viện. Modal Tab/Shift+Tab/Escape và hai ô tìm kiếm danh mục còn lại đã kiểm tra trên browser.
+
+## Nam/Nữ và phong cách — kiểm tra bản phát hành
+
+60 outfit toàn thân: 30 Nam, 30 Nữ; 60 hash ảnh và 60 tổ hợp món phân biệt. Catalog 68 món bao gồm 4 món tương thích dữ liệu cũ. 5 phong cách; giao diện bỏ nhóm danh mục áo/quần/áo khoác và link nguồn ảnh. Các phát hiện review về matcher Dạo phố, chuyển ID cũ, schema admin và ảnh cắt chân đã sửa; thêm hồi quy FAIL → PASS. Không gọi đây là reviewer tái duyệt.
+
+Browser: Nam/Nữ hiển thị 30 bộ mỗi bên; kết hợp phong cách/từ khóa/màu hoạt động. Chọn Nam + Dạo phố + áo khoác nâu + áo thun xám + quần dài đen có 1 bộ Có thể mặc ngay; lưu và bỏ yêu thích hoạt động. Admin mở men-05, duyệt Nam/Công sở/áo dài tay/đỏ rượu, danh sách có 1 bản ghi và nút xuất được bật. Mobile 360×800 không tràn ngang. Các nguồn có cả hình phong cách AI; không khẳng định tất cả ảnh là ảnh chụp thật hoặc đã xác minh giấy phép.
+
+Xác minh cuối: 69/69 tests PASS; 11 HTML, 150 tham chiếu nội bộ, 0 lỗi; toàn bộ JS qua node --check.

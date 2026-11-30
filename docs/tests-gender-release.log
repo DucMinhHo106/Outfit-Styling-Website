@@ -1,0 +1,424 @@
+TAP version 13
+# Subtest: review requires an editorial audience and at least one known style
+ok 1 - review requires an editorial audience and at least one known style
+  ---
+  duration_ms: 2.8601
+  type: 'test'
+  ...
+# Subtest: every live catalog garment can be reviewed and suggested with its canonical labels
+ok 2 - every live catalog garment can be reviewed and suggested with its canonical labels
+  ---
+  duration_ms: 10.3653
+  type: 'test'
+  ...
+# Subtest: library photo resolves a safe same-origin photo and preserves source
+ok 3 - library photo resolves a safe same-origin photo and preserves source
+  ---
+  duration_ms: 0.7275
+  type: 'test'
+  ...
+# Subtest: library photo rejects arbitrary URLs, traversal and unsafe sources
+ok 4 - library photo rejects arbitrary URLs, traversal and unsafe sources
+  ---
+  duration_ms: 0.3073
+  type: 'test'
+  ...
+# Subtest: candidate generation follows pants, tops, outerwear and excludes unrelated groups
+ok 5 - candidate generation follows pants, tops, outerwear and excludes unrelated groups
+  ---
+  duration_ms: 0.641
+  type: 'test'
+  ...
+# Subtest: maps only finite known model results in selected group and ranks top candidates
+ok 6 - maps only finite known model results in selected group and ranks top candidates
+  ---
+  duration_ms: 0.3942
+  type: 'test'
+  ...
+# Subtest: a vest can be reviewed as a layer or a standalone top
+ok 7 - a vest can be reviewed as a layer or a standalone top
+  ---
+  duration_ms: 0.5846
+  type: 'test'
+  ...
+# Subtest: source accepts HTTPS Pinterest pin URLs and rejects unsafe or misleading URLs
+ok 8 - source accepts HTTPS Pinterest pin URLs and rejects unsafe or misleading URLs
+  ---
+  duration_ms: 0.3799
+  type: 'test'
+  ...
+# Subtest: export requires explicit approval, full-body/source confirmation and known labels
+ok 9 - export requires explicit approval, full-body/source confirmation and known labels
+  ---
+  duration_ms: 1.4006
+  type: 'test'
+  ...
+# Subtest: export emits reviewed version 1 data and strips session URLs or extra fields
+ok 10 - export emits reviewed version 1 data and strips session URLs or extra fields
+  ---
+  duration_ms: 0.5529
+  type: 'test'
+  ...
+# Subtest: local upload accepts supported image MIME up to 12 MiB and rejects unsafe inputs
+ok 11 - local upload accepts supported image MIME up to 12 MiB and rejects unsafe inputs
+  ---
+  duration_ms: 0.2335
+  type: 'test'
+  ...
+# Subtest: reviewed import works without an image source link
+ok 12 - reviewed import works without an image source link
+  ---
+  duration_ms: 0.1657
+  type: 'test'
+  ...
+# Subtest: search and color intersect rather than replace each other
+ok 13 - search and color intersect rather than replace each other
+  ---
+  duration_ms: 3.6467
+  type: 'test'
+  ...
+# Subtest: Vietnamese accents, localized color names and unknown words
+ok 14 - Vietnamese accents, localized color names and unknown words
+  ---
+  duration_ms: 4.2774
+  type: 'test'
+  ...
+# Subtest: apparel category color and garment type apply together
+ok 15 - apparel category color and garment type apply together
+  ---
+  duration_ms: 3.1583
+  type: 'test'
+  ...
+# Subtest: uppercase Vietnamese D-stroke normalizes like lowercase
+ok 16 - uppercase Vietnamese D-stroke normalizes like lowercase
+  ---
+  duration_ms: 4.8129
+  type: 'test'
+  ...
+# Subtest: saving and removing publishes a change for the favorites list
+ok 17 - saving and removing publishes a change for the favorites list
+  ---
+  duration_ms: 3.8716
+  type: 'test'
+  ...
+# Subtest: blocked storage still allows saving and removing within the session
+ok 18 - blocked storage still allows saving and removing within the session
+  ---
+  duration_ms: 8.3022
+  type: 'test'
+  ...
+# Subtest: Nam catalog keeps audience, style, search and color intersected after each change
+ok 19 - Nam catalog keeps audience, style, search and color intersected after each change
+  ---
+  duration_ms: 8.5486
+  type: 'test'
+  ...
+# Subtest: Nữ catalog never includes male records and clearing filters preserves audience
+ok 20 - Nữ catalog never includes male records and clearing filters preserves audience
+  ---
+  duration_ms: 6.3781
+  type: 'test'
+  ...
+# Subtest: legacy favorite records remain visible without audience or style metadata
+ok 21 - legacy favorite records remain visible without audience or style metadata
+  ---
+  duration_ms: 5.0874
+  type: 'test'
+  ...
+# Subtest: gender routes expose both libraries outside desktop-only navigation and load taxonomy before controller
+ok 22 - gender routes expose both libraries outside desktop-only navigation and load taxonomy before controller
+  ---
+  duration_ms: 2.3295
+  type: 'test'
+  ...
+# Subtest: retired garment routes resolve directly to Nam with a working fallback link
+ok 23 - retired garment routes resolve directly to Nam with a working fallback link
+  ---
+  duration_ms: 1.5914
+  type: 'test'
+  ...
+# Subtest: public maintenance form has no image-source URL control and keeps full-body review
+ok 24 - public maintenance form has no image-source URL control and keeps full-body review
+  ---
+  duration_ms: 1.2376
+  type: 'test'
+  ...
+# Subtest: valid template and catalog accepted
+ok 25 - valid template and catalog accepted
+  ---
+  duration_ms: 2.9131
+  type: 'test'
+  ...
+# Subtest: duplicate IDs, unknown items and absent sources rejected
+ok 26 - duplicate IDs, unknown items and absent sources rejected
+  ---
+  duration_ms: 1.6545
+  type: 'test'
+  ...
+# Subtest: malformed catalogs and templates rejected without throwing
+ok 27 - malformed catalogs and templates rejected without throwing
+  ---
+  duration_ms: 2.8462
+  type: 'test'
+  ...
+# Subtest: all selected photo templates have local images, valid references and five styles
+ok 28 - all selected photo templates have local images, valid references and five styles
+  ---
+  duration_ms: 21.4218
+  type: 'test'
+  ...
+# Subtest: detail alternatives are available without a selected wardrobe
+ok 29 - detail alternatives are available without a selected wardrobe
+  ---
+  duration_ms: 0.814
+  type: 'test'
+  ...
+# Subtest: all essentials exact means ready; optional items not required
+ok 30 - all essentials exact means ready; optional items not required
+  ---
+  duration_ms: 7.3969
+  type: 'test'
+  ...
+# Subtest: one selected item still suggests but labels two missing slots
+ok 31 - one selected item still suggests but labels two missing slots
+  ---
+  duration_ms: 1.4507
+  type: 'test'
+  ...
+# Subtest: only editorial alternatives qualify, with explicit substitutions
+ok 32 - only editorial alternatives qualify, with explicit substitutions
+  ---
+  duration_ms: 0.4987
+  type: 'test'
+  ...
+# Subtest: several items in one group do not all need to be worn
+ok 33 - several items in one group do not all need to be worn
+  ---
+  duration_ms: 0.5847
+  type: 'test'
+  ...
+# Subtest: wrong occasion, no selection and unrelated items do not claim ready
+ok 34 - wrong occasion, no selection and unrelated items do not claim ready
+  ---
+  duration_ms: 1.4019
+  type: 'test'
+  ...
+# Subtest: exact matches take priority and ties use stable editorial order
+ok 35 - exact matches take priority and ties use stable editorial order
+  ---
+  duration_ms: 0.5264
+  type: 'test'
+  ...
+# Subtest: one-piece dress needs only dress and shoes, no trousers
+ok 36 - one-piece dress needs only dress and shoes, no trousers
+  ---
+  duration_ms: 0.6172
+  type: 'test'
+  ...
+# Subtest: unknown occasions and malformed selections fail closed
+ok 37 - unknown occasions and malformed selections fail closed
+  ---
+  duration_ms: 0.7374
+  type: 'test'
+  ...
+# Subtest: street style matches an actual complete outfit
+ok 38 - street style matches an actual complete outfit
+  ---
+  duration_ms: 2.9518
+  type: 'test'
+  ...
+# Subtest: toggle a single item and change occasion without losing it
+ok 39 - toggle a single item and change occasion without losing it
+  ---
+  duration_ms: 6.4734
+  type: 'test'
+  ...
+# Subtest: clear selection preserves occasion and never mutates input
+ok 40 - clear selection preserves occasion and never mutates input
+  ---
+  duration_ms: 0.6557
+  type: 'test'
+  ...
+# Subtest: audience and street style survive selection changes
+ok 41 - audience and street style survive selection changes
+  ---
+  duration_ms: 0.4453
+  type: 'test'
+  ...
+# Subtest: old trousers IDs migrate to equivalent current garments and deduplicate
+ok 42 - old trousers IDs migrate to equivalent current garments and deduplicate
+  ---
+  duration_ms: 0.6529
+  type: 'test'
+  ...
+# Subtest: selection survives a new store instance
+ok 43 - selection survives a new store instance
+  ---
+  duration_ms: 4.0294
+  type: 'test'
+  ...
+# Subtest: corrupt, wrong-shaped and future-version data recover safely
+ok 44 - corrupt, wrong-shaped and future-version data recover safely
+  ---
+  duration_ms: 0.5953
+  type: 'test'
+  ...
+# Subtest: blocked storage falls back to session memory and reports not persisted
+ok 45 - blocked storage falls back to session memory and reports not persisted
+  ---
+  duration_ms: 0.5205
+  type: 'test'
+  ...
+# Subtest: after failed write, stale storage cannot overwrite session value
+ok 46 - after failed write, stale storage cannot overwrite session value
+  ---
+  duration_ms: 0.4576
+  type: 'test'
+  ...
+# Subtest: selection removes duplicate IDs and rejects unknown occasion
+ok 47 - selection removes duplicate IDs and rejects unknown occasion
+  ---
+  duration_ms: 1.3646
+  type: 'test'
+  ...
+# Subtest: failed local writes survive a document navigation through session fallback
+ok 48 - failed local writes survive a document navigation through session fallback
+  ---
+  duration_ms: 0.4809
+  type: 'test'
+  ...
+# Subtest: session fallback overrides stale local data in the next document
+ok 49 - session fallback overrides stale local data in the next document
+  ---
+  duration_ms: 0.958
+  type: 'test'
+  ...
+# Subtest: fully blocked storage reports page-only mode for in-document favorites
+ok 50 - fully blocked storage reports page-only mode for in-document favorites
+  ---
+  duration_ms: 0.9073
+  type: 'test'
+  ...
+# Subtest: library contains thirty different full-body outfits per audience
+ok 51 - library contains thirty different full-body outfits per audience
+  ---
+  duration_ms: 56.7498
+  type: 'test'
+  ...
+# Subtest: layered outfits require an inner top as well as outerwear
+ok 52 - layered outfits require an inner top as well as outerwear
+  ---
+  duration_ms: 0.3945
+  type: 'test'
+  ...
+# Subtest: public libraries contain no image source URLs
+ok 53 - public libraries contain no image source URLs
+  ---
+  duration_ms: 2.8474
+  type: 'test'
+  ...
+# Subtest: home colors include every visible garment color
+ok 54 - home colors include every visible garment color
+  ---
+  duration_ms: 7.1854
+  type: 'test'
+  ...
+# Subtest: every photo modal preserves the whole image
+ok 55 - every photo modal preserves the whole image
+  ---
+  duration_ms: 0.8245
+  type: 'test'
+  ...
+# Subtest: reviewed women layers match the visible white top and closed blazer
+ok 56 - reviewed women layers match the visible white top and closed blazer
+  ---
+  duration_ms: 0.7242
+  type: 'test'
+  ...
+# Subtest: style slider image and its modal describe the same outfit
+ok 57 - style slider image and its modal describe the same outfit
+  ---
+  duration_ms: 1.2916
+  type: 'test'
+  ...
+# Subtest: shared wardrobe items have a representative image for each available audience
+ok 58 - shared wardrobe items have a representative image for each available audience
+  ---
+  duration_ms: 0.232
+  type: 'test'
+  ...
+# Subtest: same-document fragment link never starts a full-page transition
+ok 59 - same-document fragment link never starts a full-page transition
+  ---
+  duration_ms: 3.4964
+  type: 'test'
+  ...
+# Subtest: all catalog pages bind their actual search input to the shared controller
+ok 60 - all catalog pages bind their actual search input to the shared controller
+  ---
+  duration_ms: 5.6799
+  type: 'test'
+  ...
+# Subtest: favorites page never bypasses guarded storage with inline handlers
+ok 61 - favorites page never bypasses guarded storage with inline handlers
+  ---
+  duration_ms: 1.5586
+  type: 'test'
+  ...
+# Subtest: reference color filter stays next to reference gallery, after wardrobe suggestions
+ok 62 - reference color filter stays next to reference gallery, after wardrobe suggestions
+  ---
+  duration_ms: 1.0463
+  type: 'test'
+  ...
+# Subtest: audience style query and color intersect without changing input order or objects
+ok 63 - audience style query and color intersect without changing input order or objects
+  ---
+  duration_ms: 2.1948
+  type: 'test'
+  ...
+# Subtest: multiple styles, Vietnamese labels and D-stroke search match accent-insensitively
+ok 64 - multiple styles, Vietnamese labels and D-stroke search match accent-insensitively
+  ---
+  duration_ms: 1.1537
+  type: 'test'
+  ...
+# Subtest: legacy occasions are a fallback but explicit styleIds remain authoritative
+ok 65 - legacy occasions are a fallback but explicit styleIds remain authoritative
+  ---
+  duration_ms: 0.2627
+  type: 'test'
+  ...
+# Subtest: burgundy filters intersect with localized wine-red color search
+ok 66 - burgundy filters intersect with localized wine-red color search
+  ---
+  duration_ms: 0.1958
+  type: 'test'
+  ...
+# Subtest: unknown filters fail closed while legacy favorites remain available under all
+ok 67 - unknown filters fail closed while legacy favorites remain available under all
+  ---
+  duration_ms: 0.3057
+  type: 'test'
+  ...
+# Subtest: malformed records and fields are ignored safely without coercing objects into search
+ok 68 - malformed records and fields are ignored safely without coercing objects into search
+  ---
+  duration_ms: 0.2832
+  type: 'test'
+  ...
+# Subtest: module exposes the same browser global API without requiring a build
+ok 69 - module exposes the same browser global API without requiring a build
+  ---
+  duration_ms: 1.4512
+  type: 'test'
+  ...
+1..69
+# tests 69
+# suites 0
+# pass 69
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4428.762
