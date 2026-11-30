@@ -13,11 +13,11 @@ class Element {
  get options(){return this.children;}
 }
 async function catalog(page,items){
- const nodes=new Map(['outfitGrid','likedGrid','searchInput','productCount','likedCount','emptyState','toolbar'].map(id=>[id,new Element()]));
+ const nodes=new Map(['outfitGrid','likedGrid','searchInput','productCount','likedCount','emptyState','toolbar','catalogMore','catalogProgress'].map(id=>[id,new Element()]));
  const listeners={};
  const doc={body:{dataset:{page}},getElementById:id=>nodes.get(id),createElement:()=>new Element(),querySelector:selector=>selector==='.toolbar__inner'?nodes.get('toolbar'):null,querySelectorAll:()=>[],addEventListener:(name,fn)=>listeners[name]=fn};
- const ctx={document:doc,fetch:async url=>({ok: true,json:async()=>{assert.equal(url,'./assets/data/outfit-templates.json');return items;}}),getLikedOutfits:()=>items,buildColorFilterBar(){},createOutfitCard:item=>({outfit:item})};ctx.window=ctx;
- for(const file of ['catalog-filter','style-taxonomy','pages']){const source=path.join(root,'assets/js',file+'.js');if(fs.existsSync(source))vm.runInNewContext(fs.readFileSync(source,'utf8'),ctx);}
+ const ctx={document:doc,URLSearchParams,location:{search:''},fetch:async url=>({ok: true,json:async()=>{assert.equal(url,'./assets/data/outfit-templates.json');return items;}}),getLikedOutfits:()=>items,buildColorFilterBar(){},createOutfitCard:item=>({outfit:item})};ctx.window=ctx;
+ for(const file of ['catalog-filter','style-taxonomy','showcase','pages']){const source=path.join(root,'assets/js',file+'.js');if(fs.existsSync(source))vm.runInNewContext(fs.readFileSync(source,'utf8'),ctx);}
  listeners.DOMContentLoaded();await new Promise(resolve=>setImmediate(resolve));
  return {nodes,ctx,listeners,select:nodes.get('toolbar').children[0]?.children[0],ids:()=>nodes.get(page==='yeu-thich'?'likedGrid':'outfitGrid').children.filter(x=>x.outfit).map(x=>x.outfit.id)};
 }
@@ -61,4 +61,12 @@ test('public maintenance form has no image-source URL control and keeps full-bod
  const controls=[...html.matchAll(/<input\b[^>]*>/g)].map(match=>match[0]);
  assert.equal(controls.some(control=>/id="sourceUrl"/.test(control)),false);
  assert.ok(controls.some(control=>/id="fullBodyConfirmed"/.test(control)&&/type="checkbox"/.test(control)));
+});
+
+test('combined reference library renders 20, adds 20, hides at 60 and resets on filtering',async()=>{
+ const rows=Array.from({length:60},(_,i)=>({id:i,image:'photo-'+i,audience:i<30?'men':'women',name:'Bộ '+i,items:['Áo'],styleIds:['work'],color:i<30?'black':'white'}));
+ const ui=await catalog('outfits',rows);assert.equal(ui.ids().length,20);assert.equal(ui.nodes.get('catalogMore').hidden,false);
+ ui.nodes.get('outfitGrid').querySelectorAll=()=>[];ui.nodes.get('catalogMore').events.click();assert.equal(ui.ids().length,40);
+ ui.nodes.get('catalogMore').events.click();assert.equal(ui.ids().length,60);assert.equal(ui.nodes.get('catalogMore').hidden,true);
+ ui.ctx.applyCatalogFilters('white');assert.equal(ui.ids().length,20);assert.equal(ui.nodes.get('catalogMore').hidden,false);
 });

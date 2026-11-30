@@ -3404,10 +3404,13 @@ function renderOutfits(data) {
     const grid = document.getElementById('outfitGrid');
     if (!grid) return;
     grid.innerHTML = '';
-    data.forEach((o, i) => {
+    const samples=window.StyleMixShowcase.representatives(data, 8);
+    const summary=document.getElementById('gallerySummary');if(summary)summary.textContent=`${samples.length} bộ tiêu biểu. Khám phá thêm cách phối trong thư viện.`;
+    samples.forEach((o, i) => {
         const card = window.createOutfitCard(o, (i % 4) * 0.07);
         grid.appendChild(card);
     });
+    const link=document.getElementById('galleryMore');if(link){const params=new URLSearchParams();const query=document.getElementById('homeSearch')?.value||'';if(query)params.set('q',query);if(currentFilter!=='all')params.set('color',currentFilter);link.href='./outfits.html'+(params.size?'?'+params:'');}
     window.initScrollReveal?.();
     window.bindCursorHover?.();
 }
@@ -3444,42 +3447,21 @@ buildHomeColorPills();
 
 /* ── Trending Slider ──────────────────────────────────────── */
 (function initSlider() {
-    const track = document.getElementById('trendingTrack');
-    const dotsWrap = document.getElementById('sliderDots');
-    if (!track || !dotsWrap) return;
-
-    const TOTAL = track.querySelectorAll('.trending__slide').length;
-    let idx = 0,
-        timer;
-
-    // Build dots
-    for (let i = 0; i < TOTAL; i++) {
-        const d = document.createElement('div');
-        d.className = 'slider-dot' + (i === 0 ? ' active' : '');
-        d.addEventListener('click', () => go(i));
-        dotsWrap.appendChild(d);
+    const track=document.getElementById('trendingTrack'),dots=document.getElementById('sliderDots');
+    if(!track||!dots)return;
+    const frame=track.parentElement,prev=document.querySelector('[aria-label="Phong cách trước"]'),next=document.querySelector('[aria-label="Phong cách tiếp theo"]');
+    let index=0,stops=[];
+    function go(i){
+        index=Math.max(0,Math.min(i,stops.length-1));track.style.transform=`translateX(-${stops[index]||0}px)`;
+        dots.querySelectorAll('button').forEach((button,k)=>{button.classList.toggle('active',k===index);button.setAttribute('aria-pressed',String(k===index));});
+        prev.disabled=index===0;next.disabled=index===stops.length-1;
     }
-
-    function slideW() {
-        const s = track.querySelector('.trending__slide');
-        return s ? s.offsetWidth + 28 : 0;
+    function measure(){
+        const slide=track.querySelector('.trending__slide'),gap=parseFloat(getComputedStyle(track).gap)||0;
+        stops=window.StyleMixShowcase.sliderStops(frame.clientWidth,track.scrollWidth,slide.offsetWidth+gap);
+        dots.replaceChildren();stops.forEach((_,i)=>{const button=document.createElement('button');button.type='button';button.className='slider-dot';button.setAttribute('aria-label','Nhóm phong cách '+(i+1));button.addEventListener('click',()=>go(i));dots.append(button);});go(index);
     }
-
-    function go(i) {
-        idx = i;
-        track.style.transform = `translateX(-${idx * slideW()}px)`;
-        dotsWrap.querySelectorAll('.slider-dot').forEach((d, k) =>
-            d.classList.toggle('active', k === idx));
-    }
-
-    window.slideMove = function (dir) {
-        go((idx + dir + TOTAL) % TOTAL);
-        clearInterval(timer);
-        if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(() => window.slideMove(1), 4000);
-    };
-
-    if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches) timer = setInterval(() => window.slideMove(1), 4000);
-    window.addEventListener('resize', () => go(idx));
+    window.slideMove=dir=>go(index+dir);window.addEventListener('resize',measure);measure();
 })();
 
 /* ── Hero entrance ────────────────────────────────────────── */

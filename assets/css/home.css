@@ -378,6 +378,21 @@
 }
 
 /* ── Responsive ───────────────────────────────────────────── */
+
+/* A compact editorial gallery with readable Vietnamese captions. */
+.hot-outfits__header{margin-bottom:28px}.hot-outfits .color-filter{padding:0 0 24px;border:0;background:none}.hot-outfits .color-filter__inner{padding:0;max-width:none}
+.hot-outfits .section-title,.trending .section-title{font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(28px,3.8vw,50px);font-weight:600;letter-spacing:-.04em;line-height:1.3;text-transform:none}
+.hot-outfits,.trending{font-family:'Be Vietnam Pro','DM Sans',sans-serif}
+.hot-outfits .outfit-grid{gap:24px}.hot-outfits .outfit-card{aspect-ratio:auto;border:1px solid #383838;display:flex;flex-direction:column}
+.hot-outfits .outfit-card__img{height:auto;aspect-ratio:2/3;object-fit:contain}
+.hot-outfits .outfit-card__overlay{position:static;inset:auto;opacity:1;background:#191919;padding:16px;min-height:110px;justify-content:flex-start;gap:10px}
+.hot-outfits .outfit-card__name{transform:none;line-height:1.55;font-size:14px;font-weight:500}.hot-outfits .outfit-card__tag{font-size:10px;line-height:1.5;padding:3px 8px;border-color:#745032;background:#332318}
+.hot-outfits .outfit-card__like{opacity:1;transform:none;width:44px;height:44px;color:white}
+.gallery-more{text-align:center;border-top:1px solid #303030;margin-top:32px;padding-top:28px}.gallery-more p{color:#bdbdbd;font-size:13px;margin-bottom:16px}.gallery-more .btn{gap:20px;min-height:48px}
+.trending{padding:64px var(--section-px)}.trending__header{margin-bottom:36px}.slide__content{padding:28px 24px;min-width:0}.slide__title{font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(24px,2.2vw,36px);font-weight:600;letter-spacing:-.04em;line-height:1.35;text-transform:none}.slide__desc{font-size:14px;font-weight:400;line-height:1.8;color:#c1c1c1}.slide__content .btn{font-family:inherit;white-space:normal;line-height:1.5;padding:13px 18px}.slide__content .tag{align-self:flex-start;font-family:inherit}.trending__slide:hover .slide__img img{transform:none}
+.slider-dot,.slider-dot.active{position:relative;width:32px;height:32px;border:0;background:transparent;flex:none}.slider-dot::after{content:'';position:absolute;inset:14px 2px;background:#666;border-radius:4px}.slider-dot.active::after{background:#f97316}.slider-btn:disabled{opacity:.3;cursor:default}
+@media(max-width:768px){.trending__slide{flex-basis:100%;grid-template-columns:1fr 1fr;min-height:360px}.slide__content{padding:20px 16px}.slide__desc{font-size:12px;margin-bottom:20px}.slide__content .btn{font-size:12px;padding:10px}.hot-outfits .outfit-grid{gap:12px}.hot-outfits .outfit-card__overlay{padding:12px;min-height:130px}.hot-outfits .outfit-card__name{font-size:12px}.hot-outfits .outfit-card__like{top:8px;right:8px}.slide__title{font-size:24px}}
+
 @media (max-width: 1024px) {
     .outfit-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -401,3 +416,6 @@
         margin: 0 var(--section-px);
     }
 }
+
+@media(max-width:768px){.trending__slide{flex-basis:100%;grid-template-columns:1fr 1fr;min-height:360px}}
+.cta-banner__title{font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(30px,4.5vw,60px);font-weight:600;line-height:1.35;letter-spacing:-.035em}.cta-banner__content{padding:64px 24px}.cta-banner__desc{font-family:'Be Vietnam Pro',sans-serif}

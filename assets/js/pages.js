@@ -1,19 +1,23 @@
 'use strict';
 document.addEventListener('DOMContentLoaded',function(){
     const page=document.body.dataset.page;
-    const config={nam:['men','outfitGrid'],nu:['women','outfitGrid'],'yeu-thich':[null,'likedGrid']}[page];
+    const config={nam:['men','outfitGrid'],nu:['women','outfitGrid'],outfits:['all','outfitGrid'],'yeu-thich':[null,'likedGrid']}[page];
     if(!config)return;
     const grid=document.getElementById(config[1]);
     const search=document.getElementById('searchInput');
-    let data=[],color='all',style='all';
+    const params=new URLSearchParams(location.search||'');
+    let data=[],color=page==='outfits'?(params.get('color')||'all'):'all',style='all',visibleLimit=20;
+    if(page==='outfits'&&search)search.value=params.get('q')||'';
+    const more=document.getElementById('catalogMore'),progress=document.getElementById('catalogProgress');
+    more?.addEventListener('click',()=>{const previous=visibleLimit;visibleLimit+=20;render();grid.querySelectorAll('.outfit-card')[previous]?.querySelector('.outfit-card__open')?.focus({preventScroll:true});});
     const styleSelect=document.createElement('select');styleSelect.setAttribute('aria-label','Phong cách');styleSelect.className='category-type';
     const styleLabel=document.createElement('label');styleLabel.className='category-type-label';styleLabel.textContent='Phong cách ';styleLabel.append(styleSelect);
-    document.querySelector('.toolbar__inner')?.append(styleLabel);styleSelect.addEventListener('change',()=>{style=styleSelect.value;render();});
+    document.querySelector('.toolbar__inner')?.append(styleLabel);styleSelect.addEventListener('change',()=>{style=styleSelect.value;visibleLimit=20;render();});
     function message(text,retry){
         grid.replaceChildren();const box=document.createElement('div');box.className='catalog-message';
         const p=document.createElement('p');p.textContent=text;box.append(p);
         const button=document.createElement('button');button.className='btn btn--ghost';button.textContent=retry?'Thử lại':'Xóa điều kiện';
-        button.addEventListener('click',retry||(()=>{color='all';style='all';styleSelect.value='all';if(search)search.value='';buildColors();render();}));box.append(button);grid.append(box);
+        button.addEventListener('click',retry||(()=>{color='all';style='all';visibleLimit=20;styleSelect.value='all';if(search)search.value='';buildColors();render();}));box.append(button);grid.append(box);
     }
     function buildColors(){
         window.buildColorFilterBar([...new Set(data.flatMap(x=>[x.color||''].flat()).filter(Boolean))],config[1],data);
@@ -31,15 +35,18 @@ document.addEventListener('DOMContentLoaded',function(){
         grid.style.display=(!data.length&&page==='yeu-thich')?'none':'';
         grid.replaceChildren();
         if(!filtered.length&&(data.length||page!=='yeu-thich'))message('Không tìm thấy mẫu phù hợp. Hãy đổi từ khóa hoặc xóa điều kiện.');
-        filtered.forEach((item,i)=>{
+        const visible=page==='outfits'?window.StyleMixShowcase.page(filtered,visibleLimit):filtered;
+        if(more)more.hidden=visible.length>=filtered.length;
+        if(progress)progress.textContent=`Đang hiển thị ${visible.length} / ${filtered.length} bộ phối`;
+        visible.forEach((item,i)=>{
             const card=window.createOutfitCard(item,(i%4)*.06);
             if(page==='phu-kien'){card.classList.add('featured-card');card.querySelector('img').classList.add('featured-card__img');}
             grid.append(card);
         });
         window.initScrollReveal?.();
     }
-    window.applyCatalogFilters=function(nextColor){color=nextColor;render();};
-    search?.addEventListener('input',render);
+    window.applyCatalogFilters=function(nextColor){color=nextColor;visibleLimit=20;render();};
+    search?.addEventListener('input',()=>{visibleLimit=20;render();});
     async function load(){
         if(page==='yeu-thich'){data=window.getLikedOutfits();buildColors();render();return;}
         message('Đang tải bộ sưu tập…',load);

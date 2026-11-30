@@ -48,11 +48,25 @@
             function renderGroup(){
                 const data=catalog.filter(item=>!state.audience||state.audience==='all'||item.audiences.includes(state.audience));
                 const filtered=root.CatalogFilter.filterItems(data,{query:search.value});list.replaceChildren();
-                for(const item of filtered){
+                const matches=new Set(filtered.map(item=>item.id));
+                const candidates=templates.filter(t=>(!state.audience||state.audience==='all'||t.audience===state.audience)&&t.requiredSlots.some(slot=>slot.acceptedItemIds.some(id=>matches.has(id))));
+                const represented=new Set(candidates.flatMap(t=>t.requiredSlots.flatMap(slot=>slot.acceptedItemIds)));
+                for(const item of filtered.filter(item=>!represented.has(item.id)))candidates.push({id:'compat-'+item.id,image:item.imagesByAudience?.[state.audience]||item.image,title:item.name,itemIds:[item.id]});
+                const samples=root.StyleMixShowcase.representatives(candidates,10);
+                for(const template of samples){
+                    const card=document.createElement('article');card.className='picker-outfit';
+                    const image=document.createElement('img');image.src=template.image;image.alt=template.title;image.loading='lazy';image.width=180;image.height=270;
+                    card.append(image,text('h4',template.title));
+                    const choices=document.createElement('div');choices.className='picker-outfit__items';
+                    const ids=template.itemIds||template.requiredSlots.map(slot=>slot.acceptedItemIds[0]);
+                    for(const id of [...new Set(ids)]){
+                    const item=itemsById.get(id);if(!item||!matches.has(id))continue;
                     const button=document.createElement('button');button.type='button';button.className='picker-item';button.dataset.itemId=item.id;button.setAttribute('aria-pressed',String(state.selectedItemIds.includes(item.id)));button.classList.toggle('active',state.selectedItemIds.includes(item.id));
-                    const image=document.createElement('img');image.src=item.imagesByAudience?.[state.audience]||item.image;image.alt='Bộ phối có '+item.name.toLowerCase();image.loading='lazy';image.width=150;image.height=220;
-                    button.append(image,text('span',item.name));button.addEventListener('click',()=>change({type:'toggle',id:item.id}));list.append(button);
+                    button.setAttribute('aria-label',item.name);button.append(text('span',item.name));button.addEventListener('click',()=>change({type:'toggle',id:item.id}));choices.append(button);
+                    }
+                    card.append(choices);list.append(card);
                 }
+                const note=text('p',`Hiển thị ${samples.length} bộ tiêu biểu, mỗi ảnh một lần. Tìm tên món để xem các lựa chọn khác.`,'wardrobe-note picker-summary');filters.querySelector('.picker-summary')?.remove();filters.append(note);
                 if(!filtered.length)list.append(text('p','Chưa có món phù hợp. Đổi từ khóa để xem tiếp.','wardrobe-note'));
             }
             search.addEventListener('input',renderGroup);renderGroup();group.append(filters,list);picker.append(group);
@@ -81,13 +95,14 @@
             let count=0;
             if(!hasSelection){
                 const available=templates.filter(t=>!state.audience||state.audience==='all'||t.audience===state.audience);
-                const list=available.filter(t=>t.occasions.includes(state.occasion));count=list.length;
+                const list=root.StyleMixShowcase.representatives(available.filter(t=>t.occasions.includes(state.occasion)),3);count=list.length;
                 results.append(text('h3','Bộ mẫu theo hoàn cảnh — chưa đối chiếu tủ đồ','result-heading'));
                 const grid=document.createElement('div');grid.className='template-grid';list.forEach(t=>grid.append(renderCard(t,null)));results.append(grid);
             }else{
                 const matches=root.OutfitMatcher.matchTemplates(templates.filter(t=>!state.audience||state.audience==='all'||t.audience===state.audience),state.selectedItemIds,state.occasion);
+                let remaining=3;const seenImages=new Set();
                 for(const [key,label] of [['ready','Có thể mặc ngay'],['alternatives','Có thể thay thế'],['incomplete','Còn thiếu món']]){
-                    const list=matches[key];count+=list.length;if(!list.length)continue;
+                    const list=matches[key].filter(entry=>{const image=templatesById.get(entry.templateId).image;if(seenImages.has(image)||remaining===0)return false;seenImages.add(image);remaining--;return true;});count+=list.length;if(!list.length)continue;
                     results.append(text('h3',label+' · '+list.length,'result-heading'));
                     const grid=document.createElement('div');grid.className='template-grid';grid.dataset.matchGroup=key;list.forEach(entry=>grid.append(renderCard(templatesById.get(entry.templateId),entry)));results.append(grid);
                 }

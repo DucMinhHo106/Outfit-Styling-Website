@@ -1,0 +1,82 @@
+TAP version 13
+# Subtest: representative samples have unique photos and include both audiences
+not ok 1 - representative samples have unique photos and include both audiences
+  ---
+  duration_ms: 1.3478
+  type: 'test'
+  location: 'C:\\Users\\LENOVO\\.codex\\.chatgpt-projects\\g-p-69ef37583ddc8191b82e124bf0f55e7f\\outfit-styling-upgrade\\tests\\showcase.test.cjs:3:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Cannot find module '../assets/js/showcase.js'
+    Require stack:
+    - C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\showcase.test.cjs
+  code: 'MODULE_NOT_FOUND'
+  stack: |-
+    Function._resolveFilename (node:internal/modules/cjs/loader:1430:15)
+    defaultResolveImpl (node:internal/modules/cjs/loader:1040:19)
+    resolveForCJSWithHooks (node:internal/modules/cjs/loader:1045:22)
+    Function._load (node:internal/modules/cjs/loader:1216:25)
+    wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    Module.require (node:internal/modules/cjs/loader:1527:12)
+    require (node:internal/modules/helpers:147:16)
+    load (C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\showcase.test.cjs:2:16)
+    TestContext.<anonymous> (C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\showcase.test.cjs:5:16)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+  ...
+# Subtest: gallery pagination appends 20 and ends without duplicates
+not ok 2 - gallery pagination appends 20 and ends without duplicates
+  ---
+  duration_ms: 0.523
+  type: 'test'
+  location: 'C:\\Users\\LENOVO\\.codex\\.chatgpt-projects\\g-p-69ef37583ddc8191b82e124bf0f55e7f\\outfit-styling-upgrade\\tests\\showcase.test.cjs:7:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Cannot find module '../assets/js/showcase.js'
+    Require stack:
+    - C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\showcase.test.cjs
+  code: 'MODULE_NOT_FOUND'
+  stack: |-
+    Function._resolveFilename (node:internal/modules/cjs/loader:1430:15)
+    defaultResolveImpl (node:internal/modules/cjs/loader:1040:19)
+    resolveForCJSWithHooks (node:internal/modules/cjs/loader:1045:22)
+    Function._load (node:internal/modules/cjs/loader:1216:25)
+    wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    Module.require (node:internal/modules/cjs/loader:1527:12)
+    require (node:internal/modules/helpers:147:16)
+    load (C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\showcase.test.cjs:2:16)
+    TestContext.<anonymous> (C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\showcase.test.cjs:9:12)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+  ...
+# Subtest: slider ends at last full viewport with three desktop stops, four mobile stops
+not ok 3 - slider ends at last full viewport with three desktop stops, four mobile stops
+  ---
+  duration_ms: 0.6558
+  type: 'test'
+  location: 'C:\\Users\\LENOVO\\.codex\\.chatgpt-projects\\g-p-69ef37583ddc8191b82e124bf0f55e7f\\outfit-styling-upgrade\\tests\\showcase.test.cjs:11:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Cannot find module '../assets/js/showcase.js'
+    Require stack:
+    - C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\showcase.test.cjs
+  code: 'MODULE_NOT_FOUND'
+  stack: |-
+    Function._resolveFilename (node:internal/modules/cjs/loader:1430:15)
+    defaultResolveImpl (node:internal/modules/cjs/loader:1040:19)
+    resolveForCJSWithHooks (node:internal/modules/cjs/loader:1045:22)
+    Function._load (node:internal/modules/cjs/loader:1216:25)
+    wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    Module.require (node:internal/modules/cjs/loader:1527:12)
+    require (node:internal/modules/helpers:147:16)
+    load (C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\showcase.test.cjs:2:16)
+    TestContext.<anonymous> (C:\Users\LENOVO\.codex\.chatgpt-projects\g-p-69ef37583ddc8191b82e124bf0f55e7f\outfit-styling-upgrade\tests\showcase.test.cjs:12:19)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 0
+# fail 3
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 337.8786

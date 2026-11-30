@@ -8,6 +8,8 @@ Thư viện phối đồ cơ bản cho học sinh, sinh viên và dân công s�
 - 60 outfit toàn thân: 30 Nam và 30 Nữ; 68 món cơ bản để đối chiếu tủ đồ.
 - Lọc theo Công sở, Đi học, Đi chơi, Dạo phố và Thuyết trình/phỏng vấn; kết hợp từ khóa và màu.
 - Chọn riêng một món hoặc nhiều món đang có để tìm bộ phối, xem phần còn thiếu và phương án thay thế.
+- Bộ chọn hiển thị 10 ảnh bộ phối khác nhau; chọn riêng từng món qua nút dưới ảnh, tìm kiếm để xem món khác.
+- Gợi ý tối đa 3 bộ; trang chủ có 8 outfit tham khảo, nút Hiển thị thêm mở `outfits.html` với 20 bộ và tải thêm 20 mỗi lần.
 - Xem hướng dẫn mặc, lưu/bỏ yêu thích và ghi nhớ lựa chọn trên trình duyệt.
 - Giữ thiết kế tối/cam; Hot Hits đã bỏ. Các URL danh mục áo/quần/áo khoác cũ chuyển tới thư viện Nam.
 

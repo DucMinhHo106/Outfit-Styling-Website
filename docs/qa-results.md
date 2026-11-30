@@ -36,3 +36,11 @@ Xác minh cuối: 69/69 tests PASS; 11 HTML, 150 tham chiếu nội bộ, 0 lỗ
 Runtime commit 09bb779f8732791688ec2bb5ffd520921f345f5d đã push main repo gốc; Cloudflare release https://d3784d75.stylemix.pages.dev, production https://stylemix.pages.dev/. Đối chiếu 88 file production đúng byte, gồm đủ 60 ảnh và 5 file hai portfolio. Browser production: Nam 30 bộ, lọc Dạo phố, modal ảnh trọn khung và 0 link nguồn.
 
 Portfolio My-Portfolio main a555660, release https://00efd219.my-portfolio-aez.pages.dev; Portfolio-Services main c8c8c8d, release https://f1171037.duc-minh-services.pages.dev. Cả hai đã push và deploy thành công, giới thiệu chức năng thay vì nguồn dữ liệu. Notion project journal đã cập nhật trạng thái và bằng chứng phát hành: https://app.notion.com/p/42332987e493819e9cbcc94465486c22.
+
+## Chỉnh UI trang chủ theo ảnh — 01/12/2026
+
+Bộ chọn gom món theo một ảnh bộ phối, 10 ảnh khác nhau, vẫn có nút chọn riêng từng món và tìm kiếm. Kết quả tối đa 3 bộ trên toàn bộ nhóm, ưu tiên mặc ngay rồi thay thế/thiếu. Gallery trang chủ 8 mẫu Nam/Nữ, trang outfits.html tải 20 rồi +20 đến60 và ẩn nút khi hết. Lọc theo màu/từ khóa được chuyển từ trang chủ.
+
+Áp dụng ui-ux-pro-max: truy vấn keyboard focus (Web) và Vietnamese Friendly typography; giữ native select với màu tối, chevron cam và focus. Dùng Be Vietnam Pro cho khu vực tham khảo, style và CTA. Slider bỏ tự chạy, dots là nút có tên và aria-pressed; 3 điểm dừng desktop thay 4, giới hạn offset theo kích thước viewport.
+
+Xác minh: 73/73 Node tests PASS, 12 HTML/181 tham chiếu/0 lỗi, JS syntax hợp lệ. Browser desktop: picker10/10 ảnh unique, kết quả3, gallery8; tìm quần short navy còn1thẻ, chọn riêng được; thư viện20→40→60 rồi ẩn nút. Slider cuối chạm cạnh viewport, không ô trống. Mobile375×812: sửa các ô chọn xếp hàng, không chồng nhau hoặc tràn ngang; gallery20 bộ. Focus native select hiển thị rõ.

@@ -6,10 +6,10 @@
   <title>StyleMIX — Phối từ đồ bạn có</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="./assets/css/global.css?v=20261130-release"/>
-  <link rel="stylesheet" href="./assets/css/home.css?v=20261130-release"/>
-  <link rel="stylesheet" href="./assets/css/wardrobe.css?v=20261130-release"/>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="./assets/css/global.css?v=20261201"/>
+  <link rel="stylesheet" href="./assets/css/home.css?v=20261201"/>
+  <link rel="stylesheet" href="./assets/css/wardrobe.css?v=20261201"/>
   <meta name="description" content="Tìm bộ phối mẫu cơ bản từ những món bạn có. Gợi ý rõ đồ đã có, món thay thế và phần còn thiếu cho đi học, công sở hoặc đi chơi."/>
   <meta property="og:title" content="StyleMIX — Mix &amp; Match Your Style"/>
   <meta property="og:description" content="Tìm bộ phối mẫu cơ bản từ những món bạn có. Gợi ý rõ đồ đã có, món thay thế và phần còn thiếu cho đi học, công sở hoặc đi chơi."/>
@@ -111,12 +111,7 @@
     </div>
   </section>
 
-  <section class="color-filter">
-    <div class="color-filter__inner reveal">
-      <span class="color-filter__label">Màu outfit tham khảo:</span>
-      <div class="color-filter__pills" id="homeColorPills"></div>
-    </div>
-  </section>
+
 
     <section class="hot-outfits" id="hot-outfits">
     <div class="section-inner">
@@ -125,7 +120,14 @@
         <h2 class="section-title" style="margin-top:14px">Outfit <span class="accent">tham khảo</span></h2>
         <p class="section-sub">Một số ý tưởng phối đồ để bạn tham khảo và tìm phong cách phù hợp</p>
       </div>
+  <section class="color-filter" aria-label="Lọc outfit tham khảo">
+    <div class="color-filter__inner reveal">
+      <span class="color-filter__label">Màu outfit tham khảo:</span>
+      <div class="color-filter__pills" id="homeColorPills"></div>
+    </div>
+  </section>
       <div class="outfit-grid" id="outfitGrid"></div>
+      <div class="gallery-more"><p id="gallerySummary">8 bộ tiêu biểu. Còn nhiều cách phối để khám phá.</p><a class="btn btn--primary" id="galleryMore" href="./outfits.html">Hiển thị thêm <span aria-hidden="true">↗</span></a></div>
 
     </div>
   </section>
@@ -185,14 +187,15 @@
     </div>
   </footer>
 
-  <script src="./assets/js/catalog-filter.js?v=20261130-release"></script>
-  <script src="./assets/js/outfit-storage.js?v=20261130-release"></script>
-  <script src="./assets/js/global.js?v=20261130-release"></script>
-  <script src="./assets/js/home.js?v=20261130-release"></script>
-  <script src="./assets/js/style-taxonomy.js?v=20261130-release"></script>
-  <script src="./assets/js/admin-core.js?v=20261130-release"></script>
-  <script src="./assets/js/outfit-data.js?v=20261130-release"></script>
-  <script src="./assets/js/outfit-matcher.js?v=20261130-release"></script>
-  <script src="./assets/js/outfit-picker.js?v=20261130-release"></script>
+  <script src="./assets/js/catalog-filter.js?v=20261201"></script>
+  <script src="./assets/js/outfit-storage.js?v=20261201"></script>
+  <script src="./assets/js/global.js?v=20261201"></script>
+  <script src="./assets/js/showcase.js?v=20261201"></script>
+  <script src="./assets/js/home.js?v=20261201"></script>
+  <script src="./assets/js/style-taxonomy.js?v=20261201"></script>
+  <script src="./assets/js/admin-core.js?v=20261201"></script>
+  <script src="./assets/js/outfit-data.js?v=20261201"></script>
+  <script src="./assets/js/outfit-matcher.js?v=20261201"></script>
+  <script src="./assets/js/outfit-picker.js?v=20261201"></script>
 </body>
 </html>

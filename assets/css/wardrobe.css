@@ -38,3 +38,33 @@ button:disabled{opacity:.5;cursor:default}button:focus-visible,a:focus-visible,s
 .page-hero+.library-links{padding:0 var(--section-px);max-width:1280px;margin:20px auto}
 
 .picker-items{max-height:540px;overflow-y:auto;overscroll-behavior:contain}.picker-filters input{background:var(--color-bg-3);color:var(--color-text);border:1px solid var(--color-border);border-radius:8px;padding:10px;min-width:0;width:100%}
+
+/* Curated outfits: one photograph, individually selectable garments. */
+.wardrobe__controls{gap:16px;padding:20px;background:#141414;border:1px solid #343434;border-radius:16px}
+.wardrobe__controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto}.wardrobe__controls label{min-width:0}
+.wardrobe__controls label{flex:1;min-width:0;font-size:12px;font-weight:600;letter-spacing:.025em;color:#bdbdbd}
+.wardrobe select,.category-type{appearance:none;color-scheme:dark;border:1px solid #626262;border-radius:10px;min-height:52px;background-color:#202020;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%23f97316' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding:12px 48px 12px 16px;color:#f5f5f5;font-size:15px;font-weight:500;width:100%;transition:border-color .18s,background-color .18s}
+.wardrobe select:hover,.category-type:hover{border-color:#f97316;background-color:#29221c}.wardrobe select:focus-visible,.category-type:focus-visible{outline:2px solid #fb923c;outline-offset:3px}
+.wardrobe select option,.category-type option{background:#202020;color:#fff}
+.wardrobe select{min-width:0}
+.picker-filters{flex-direction:column;gap:0}.picker-summary{margin:10px 0 0;font-size:12px;color:#bdbdbd}
+.picker-items{grid-template-columns:repeat(5,minmax(0,1fr));max-height:none;overflow:visible;gap:16px;padding:4px 20px 20px}
+.picker-outfit{min-width:0;background:#191919;border:1px solid #363636;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.picker-outfit>img{width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;background:#202020}
+.picker-outfit h4{font-size:13px;font-weight:600;line-height:1.5;padding:14px 12px 8px}
+.picker-outfit__items{display:flex;gap:6px;flex-wrap:wrap;padding:0 12px 14px}
+.picker-outfit .picker-item{display:inline-flex;flex-direction:row;justify-content:flex-start;padding:8px 10px;border-radius:8px;min-height:40px;font-size:12px;line-height:1.4;gap:6px;text-align:left;background:#252525;border-color:#595959}
+.picker-outfit .picker-item::before{content:'+';font-size:16px;line-height:1;color:#bdbdbd}.picker-outfit .picker-item[aria-pressed="true"]::before{content:'✓';color:#fdba74}
+.picker-outfit .picker-item:hover{border-color:#fb923c}.picker-outfit .picker-item.active{background:#382316;border-color:#f97316;color:#fed7aa}
+.catalog-more{text-align:center;padding:8px var(--section-px) 64px}.catalog-more p{margin-bottom:18px;color:#bdbdbd;font-size:14px}
+[data-page="outfits"]{font-family:'Be Vietnam Pro','DM Sans',sans-serif}
+[data-page="outfits"] .page-hero__title{font-family:'Be Vietnam Pro',sans-serif;font-size:clamp(32px,5vw,60px);line-height:1.3;font-weight:600;letter-spacing:-.04em;text-transform:none}
+[data-page="outfits"] .outfit-card{aspect-ratio:auto;display:flex;flex-direction:column;border:1px solid #363636}
+[data-page="outfits"] .outfit-card__img{height:auto;aspect-ratio:2/3;object-fit:contain}
+[data-page="outfits"] .outfit-card__overlay{position:static;opacity:1;inset:auto;padding:16px;background:#191919;min-height:100px;justify-content:flex-start}
+[data-page="outfits"] .outfit-card__name{transform:none;line-height:1.55}
+[data-page="outfits"] .outfit-card__like{opacity:1;transform:none;width:44px;height:44px;color:white}
+.outfit-card__open:focus-visible{outline-offset:-5px}
+@media(max-width:1100px){.picker-items{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.picker-items{grid-template-columns:repeat(2,minmax(0,1fr));padding:0 12px 12px;gap:10px}.wardrobe__controls{padding:16px}.wardrobe__controls label{min-width:0}.picker-outfit h4{font-size:12px}.picker-outfit__items{padding:0 8px 10px}.picker-outfit .picker-item{min-height:44px;font-size:11px}}
+@media(max-width:700px){.wardrobe__controls{grid-template-columns:minmax(0,1fr)}.wardrobe__controls label{min-width:0;width:100%}.wardrobe__controls .btn{width:100%}}
