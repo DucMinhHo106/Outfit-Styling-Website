@@ -44,3 +44,5 @@ Bộ chọn gom món theo một ảnh bộ phối, 10 ảnh khác nhau, vẫn c�
 Áp dụng ui-ux-pro-max: truy vấn keyboard focus (Web) và Vietnamese Friendly typography; giữ native select với màu tối, chevron cam và focus. Dùng Be Vietnam Pro cho khu vực tham khảo, style và CTA. Slider bỏ tự chạy, dots là nút có tên và aria-pressed; 3 điểm dừng desktop thay 4, giới hạn offset theo kích thước viewport.
 
 Xác minh: 73/73 Node tests PASS, 12 HTML/181 tham chiếu/0 lỗi, JS syntax hợp lệ. Browser desktop: picker10/10 ảnh unique, kết quả3, gallery8; tìm quần short navy còn1thẻ, chọn riêng được; thư viện20→40→60 rồi ẩn nút. Slider cuối chạm cạnh viewport, không ô trống. Mobile375×812: sửa các ô chọn xếp hàng, không chồng nhau hoặc tràn ngang; gallery20 bộ. Focus native select hiển thị rõ.
+
+Phát hành UI: runtime commit e9b22e3484e45fd0eb73ae0e97814ce363815a2c đã push main; Cloudflare release https://d42bd262.stylemix.pages.dev, production https://stylemix.pages.dev/. 152/152 file runtime khớp byte khi đối chiếu production. Browser production xác nhận picker10 unique/3results/8gallery và trang mới20→40. Notion journal đã cập nhật metrics, quyết định thiết kế và link bằng chứng.
