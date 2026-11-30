@@ -46,3 +46,9 @@ Người dùng đã yêu cầu merge main, push repo cũ và deploy trực tiế
 Browser: Nam/Nữ hiển thị 30 bộ mỗi bên; kết hợp phong cách/từ khóa/màu hoạt động. Chọn Nam + Dạo phố + áo khoác nâu + áo thun xám + quần dài đen có 1 bộ Có thể mặc ngay; lưu và bỏ yêu thích hoạt động. Admin mở men-05, duyệt Nam/Công sở/áo dài tay/đỏ rượu, danh sách có 1 bản ghi và nút xuất được bật. Mobile 360×800 không tràn ngang. Các nguồn có cả hình phong cách AI; không khẳng định tất cả ảnh là ảnh chụp thật hoặc đã xác minh giấy phép.
 
 Xác minh cuối: 69/69 tests PASS; 11 HTML, 150 tham chiếu nội bộ, 0 lỗi; toàn bộ JS qua node --check.
+
+## Cloudflare production đã xác minh
+
+Runtime commit 09bb779f8732791688ec2bb5ffd520921f345f5d đã push main repo gốc; Cloudflare release https://d3784d75.stylemix.pages.dev, production https://stylemix.pages.dev/. Đối chiếu 88 file production đúng byte, gồm đủ 60 ảnh và 5 file hai portfolio. Browser production: Nam 30 bộ, lọc Dạo phố, modal ảnh trọn khung và 0 link nguồn.
+
+Portfolio My-Portfolio main a555660, release https://00efd219.my-portfolio-aez.pages.dev; Portfolio-Services main c8c8c8d, release https://f1171037.duc-minh-services.pages.dev. Cả hai đã push và deploy thành công, giới thiệu chức năng thay vì nguồn dữ liệu. Notion project journal đã cập nhật trạng thái và bằng chứng phát hành: https://app.notion.com/p/42332987e493819e9cbcc94465486c22.
